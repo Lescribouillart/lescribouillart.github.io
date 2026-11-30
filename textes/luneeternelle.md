@@ -1,4 +1,4 @@
-## Chapitre I : L'Encre de la Nouvelle Destinée.
+## Prologue : L'Encre de la Nouvelle Destinée.
 
 Depuis 20 année déjà, Idris Kel'walil était un architecte au service du roi Rem. Il avait conçu chaque centimètre carré du palais, ainsi que toutes les infrastructures qui faisaient du royaume d'Ameyades le berceau des cités idéales. Au nord se trouvait Sanà, la capitale, choisit comme la plus resplendissante de toutes. Même si Idris demeurait une personne très respectée à la cour, les prêtres de la Lune Éternelle complotaient contre lui.
 
@@ -12,3 +12,4 @@ Le message disait : "Je me nomme Pyrros, tu vas concevoir une carte du monde pou
 Un autre message disait : " Cesses de me résister. Je me nomme Pyrros, avec cette encre, tu vas tracer une carte pour moi." Idris tenta une nouvelle fois de dessiner les plans, mais sa plume n'étalait aucune substance visible. C'est là qu'il fit le lien, cette encre que l'on lui avait offerte était peut-être spéciale. Bien décidé à ne pas se laisser faire, il demanda aux gardes de se débarrasser de la plume et de l'encrier. Les deux molosses s’exécutèrent sans sourciller, quelques heures plus tard les objets aux propriétés étranges furent jetés depuis le pont d'un bateau, puis ils disparurent dans les profondeurs de la mer Noire.
 
 Quand il fut calmé, l'architecte reprit une nouvelle fois son travail. Les lignes et les courbes se tracèrent non sans mal, jusqu'à qu'une vive douleur lui brûla les entrailles. Incapable de continuer, son supplice dura pendant des secondes interminables. Il était impossible pour lui de parler ou d'appeler à l'aide. Idris était plié en deux sur le sol, à deux doigts de perdre conscience. Son calvaire prit fin au moment où il pensait que tout était terminé. À présent, il en était sûr, on avait essayé de l'empoisonner.
+
