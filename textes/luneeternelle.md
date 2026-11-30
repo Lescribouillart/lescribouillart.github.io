@@ -13,3 +13,11 @@ Un autre message disait : " Cesses de me résister. Je me nomme Pyrros, avec cet
 
 Quand il fut calmé, l'architecte reprit une nouvelle fois son travail. Les lignes et les courbes se tracèrent non sans mal, jusqu'à qu'une vive douleur lui brûla les entrailles. Incapable de continuer, son supplice dura pendant des secondes interminables. Il était impossible pour lui de parler ou d'appeler à l'aide. Idris était plié en deux sur le sol, à deux doigts de perdre conscience. Son calvaire prit fin au moment où il pensait que tout était terminé. À présent, il en était sûr, on avait essayé de l'empoisonner.
 
+Se cramponnant à sa seule volonté, il se redressa sur ses deux jambes. Son corps était lacéré par des courbatures qui le transperçaient comme des lames de couteaux. Vu son état plus que précaire, il resta appuyé sur son bureau comme il aurait pu le faire avec des béquilles. Idris observa à nouveau la surface du plan, elle était toujours complètement vide. Toutefois, il commença à distinguer une écriture se profiler mot après mot, pour finir par formuler une demande semblable avec une légère mise en garde. " Je suis Pyrros, tu vas dessiner une carte pour moi, où tu périras.".
+
+Ne sachant que faire, Idris expliqua qu'il n'était pas cartographe. Pour obtenir une carte précise, il devait se rendre sur le terrain. L'architecte était persuadé que le soi-disant poison dont il était la victime, le faisait délirer.
+
+*- Mais quelle représentation du royaume ? Lui demanda-t-il.* 
+
+L'encre continua à couler jusqu'à obtenir une nouvelle réponse. "Je ne parle pas d'une carte du Royaume d'Ameyades, mais une représentation des territoires qui s'étendent aussi loin que tu seras capable de naviguer." Les réponses aux nombreux questionnements de l'architecte s'arrêtèrent ici, l'entité énigmatique ne reprit plus contact avec lui pendant les semaines qui suivirent. Pendant ce temps-là, Idris usa de tous ses arguments pour convaincre le roi de renoncer à son projet d'observatoire. 
+À la place, il lui proposa de se consacrer à une tâche encore plus prestigieuse. Celle de cartographier le monde connu.
