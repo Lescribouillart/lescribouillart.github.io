@@ -13,20 +13,10 @@
         body.style.setProperty('--site-header-height', `${header.offsetHeight}px`);
     };
 
-    const suppressTransitions = (fn) => {
-        body.classList.add('header-no-anim');
-        fn();
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                body.classList.remove('header-no-anim');
-            });
-        });
-    };
-
-    suppressTransitions(syncHeaderHeight);
+    syncHeaderHeight();
 
     window.addEventListener('load', () => {
-        suppressTransitions(syncHeaderHeight);
+        syncHeaderHeight();
     });
 
     window.addEventListener('resize', syncHeaderHeight);

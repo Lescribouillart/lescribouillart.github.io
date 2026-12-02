@@ -467,13 +467,7 @@ body.has-scroll-header .site-header-spacer {
 }
 
 body.has-scroll-header .header-drawer-toggle {
-    transition: top 0.25s ease, transform 0.25s ease, background-color 0.2s ease, border-color 0.2s ease;
-}
-
-body.header-no-anim .header-drawer-toggle,
-body.header-no-anim .intro-site-content .intro-search-container {
-    opacity: 0 !important;
-    transition: none !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .intro-drawer-toggle {
@@ -6138,14 +6132,50 @@ a.highlight-blue {
     }
 }
 
+@media (min-width: 900px) and (max-width: 1279px) {
+    .header-drawer-toggle {
+        position: fixed;
+        left: 8px;
+        top: 125px;
+        transform: none;
+        z-index: 1105;
+        transition: none;
+    }
+
+    .header-drawer-toggle--second {
+        left: 76px;
+    }
+
+    .intro-site-content .intro-search-container {
+        position: fixed;
+        top: 111px;
+        right: 37px;
+        transform: translateY(-50%);
+        margin: 0;
+        padding-right: 0;
+        z-index: 1105;
+        transition: none;
+    }
+
+    body.has-scroll-header.header-scrolled .header-drawer-toggle,
+    body.has-scroll-header.header-scrolled .intro-site-content .intro-search-container {
+        top: 125px;
+        transition: none;
+    }
+
+    body.has-scroll-header.header-scrolled .intro-site-content .intro-search-container {
+        top: 111px;
+    }
+}
+
 @media (min-width: 1280px) {
     .header-drawer-toggle {
         position: fixed;
         left: 8px;
-        /* déplacé de 40px vers le haut par rapport à l'origine (10px vers le bas) */
-        top: calc((var(--site-header-height, 230px) * 0.7) - 40px);
+        top: 125px;
         transform: none;
         z-index: 1105;
+        transition: none;
     }
 
     .header-drawer-toggle--second {
@@ -6172,15 +6202,13 @@ a.highlight-blue {
 
     .intro-site-content .intro-search-container {
         position: fixed;
-        /* aligner verticalement sur le centre du bouton hamburger */
-        top: calc((var(--site-header-height, 230px) * 0.7) - 14px);
+        top: 111px;
         right: 37px;
-        /* centrer le conteneur sur ce point */
         transform: translateY(-50%);
         margin: 0;
         padding-right: 0;
         z-index: 1105;
-        transition: top 0.25s ease;
+        transition: none;
     }
 
     .intro-site-content .intro-search-container #search-input {
@@ -6202,14 +6230,13 @@ a.highlight-blue {
     }
 
     body.has-scroll-header.header-scrolled .header-drawer-toggle {
-        /* ajusté de -40px pour rester cohérent avec le déplacement global */
-        top: calc(96px - 40px);
+        top: 125px;
+        transition: none;
     }
 
     body.has-scroll-header.header-scrolled .intro-site-content .intro-search-container {
-        /* centré sur le bouton hamburger en état compact */
-        top: 82px; /* équivalent à calc(96px - 14px) */
-        transition: top 0.25s ease;
+        top: 111px;
+        transition: none;
     }
 }
 
