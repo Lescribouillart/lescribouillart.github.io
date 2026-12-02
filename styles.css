@@ -225,6 +225,8 @@ select {
     --secondary-color: #7ba3d8;
     /* Couleur spécifique pour l'en-tête de la page d'accueil */
     --index-header-bg: #2f2e3a;
+    --header-bottom-bg: #3a4658;
+    --header-color-split: calc(78% - 70px);
     --text-color: #e0e0e0;
     --text-light: #a8a8a8;
     --bg-color: #2f2e3a;
@@ -290,8 +292,13 @@ select {
    HEADER & NAVIGATION
    ======================================== */
 .header {
-    /* Fond uni demandé par l'utilisateur */
-    background: #2f2e3a !important;
+    background: linear-gradient(
+        to bottom,
+        #2f2e3a 0,
+        #2f2e3a var(--header-color-split),
+        var(--header-bottom-bg) var(--header-color-split),
+        var(--header-bottom-bg) 100%
+    ) !important;
     border-bottom: none !important;
     position: relative;
     overflow: visible;
@@ -303,13 +310,13 @@ select {
    Utilisez la variable --index-header-bg pour personnaliser la couleur
    sans impacter les autres en-têtes du site. */
 .header.header--index {
-    background: var(--index-header-bg, #39506a);
+    background: var(--index-header-bg, #2f2e3a);
 }
 
-/* Ensure index header color wins over other rules (higher specificity) */
+/* Le header compact de l'index conserve sa couleur unie. */
 body.index-page .header.header--index,
 body.has-scroll-header .header.header--index {
-    background: var(--index-header-bg, #39506a) !important;
+    background: var(--index-header-bg, #2f2e3a) !important;
 }
 
 body.has-scroll-header .header {
@@ -434,7 +441,7 @@ body.has-scroll-header .site-header-spacer {
     padding: 0 0.9rem;
     border: 1px solid rgba(232, 227, 213, 0.24);
     border-radius: 16px;
-    background: rgba(123, 163, 216, 0.12);
+    background: #2f2e3a;
     cursor: pointer;
     z-index: 20;
     transition: background-color 0.2s ease, border-color 0.2s ease;
@@ -467,7 +474,7 @@ body.header-no-anim .intro-site-content .intro-search-container {
 
 .header-drawer-toggle:hover,
 .header-drawer-toggle:focus-visible {
-    background: rgba(123, 163, 216, 0.2);
+    background: #2f2e3a;
     border-color: rgba(123, 163, 216, 0.65);
     outline: none;
 }
