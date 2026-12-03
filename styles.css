@@ -1127,7 +1127,7 @@ body.has-scroll-header.header-scrolled .nav {
     position: absolute;
     right: -450px;
     top: 50%;
-    transform: translateY(-50%);
+    transform: translateY(calc(-50% + 30px));
     margin-left: 0;
     padding-right: 0;
 }
@@ -6162,7 +6162,7 @@ a.highlight-blue {
 
     .intro-site-content .intro-search-container {
         position: fixed;
-        top: 111px;
+        top: 141px;
         right: 37px;
         transform: translateY(-50%);
         margin: 0;
@@ -6178,7 +6178,7 @@ a.highlight-blue {
     }
 
     body.has-scroll-header.header-scrolled .intro-site-content .intro-search-container {
-        top: 111px;
+        top: 141px;
     }
 }
 
@@ -6216,7 +6216,7 @@ a.highlight-blue {
 
     .intro-site-content .intro-search-container {
         position: fixed;
-        top: 111px;
+        top: 141px;
         right: 37px;
         transform: translateY(-50%);
         margin: 0;
@@ -6249,7 +6249,7 @@ a.highlight-blue {
     }
 
     body.has-scroll-header.header-scrolled .intro-site-content .intro-search-container {
-        top: 111px;
+        top: 141px;
         transition: none;
     }
 }
