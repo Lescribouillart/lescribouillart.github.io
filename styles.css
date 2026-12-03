@@ -373,7 +373,7 @@ body.has-scroll-header .site-header-spacer {
     z-index: 1;
     user-select: none;
     pointer-events: none;
-    transform: translate(0, 18px);
+    transform: translate(0, 38px);
     transform-origin: center bottom;
     transition: opacity 0.25s ease, transform 0.25s ease, height 0.25s ease;
 }
@@ -1021,7 +1021,7 @@ body.home-drawer-open .intro-site-content .intro-search-container {
     margin-left: 0;
     margin-top: 2px;
     position: relative;
-    top: 16px;
+    top: 36px;
     z-index: 3;
     padding: 0.3rem 1.1rem;
     background-color: #2f2e3a;
@@ -1045,7 +1045,7 @@ body.has-scroll-header.header-scrolled .header .container::before {
 body.has-scroll-header.header-scrolled .header-rootline {
     height: 58px;
     opacity: 0.78;
-    transform: translate(0, 14px);
+    transform: translate(0, 34px);
 }
 
 body.has-scroll-header.header-scrolled .logo {
@@ -1066,7 +1066,7 @@ body.has-scroll-header.header-scrolled .tagline {
 
 body.has-scroll-header.header-scrolled .nav {
     gap: 1.3rem;
-    top: 6px;
+    top: 26px;
     transform: translateY(-0.25rem);
 }
 
