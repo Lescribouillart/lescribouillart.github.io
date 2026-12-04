@@ -22,4 +22,26 @@ Ne sachant que faire, Idris expliqua qu'il n'était pas cartographe. Pour obteni
 L'encre continua à couler jusqu'à obtenir une nouvelle réponse. "Je ne parle pas d'une carte du Royaume d'Ameyades, mais une représentation des territoires qui s'étendent aussi loin que tu seras capable de naviguer." Les réponses aux nombreux questionnements de l'architecte s'arrêtèrent ici, l'entité énigmatique ne reprit plus contact avec lui pendant les semaines qui suivirent. Pendant ce temps-là, Idris usa de tous ses arguments pour convaincre le roi de renoncer à son projet d'observatoire. 
 À la place, il lui proposa de se consacrer à une tâche encore plus prestigieuse. Celle de cartographier le monde connu.
 
-## Prologue : L'Encre de la Nouvelle Destinée.
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Chapitre I : Le voyage jusqu'à Seysame.
+Au printemps, une caravane fut affrétée dans la cour du palais. Elle était composée d'un chariot tiré par deux mules, et de trois dromadaires. L'objectif de ce premier voyage était de rejoindre le port de Seysame. Cette ville côtière se trouvait au sud du pays. De là, un équipage et un navire les attendrait, prêt à partir au quatre coins du monde.
+
+Si Idris voulait rallier les deux points, l'expédition lui prendrait sûrement plusieurs jours. Ses deux gardes du corps habituel l'attendaient pour le départ. Et non loin d'eux, il y avait également un domestique qui s'occupait de l'intendance et de la conduite du chariot.
+Lors de son arrivée, Idris fit une longue inspection du matériel pour être sûr de palier à toutes éventualités. Mais au fond de lui, il savait que ses raisons étaient tout autres, il souhaitait retarder autant que possible le moment du départ. 
+
+Toutes ces années, il avait participé à la construction de nombreux projets pour la gloire de son royaume, Idris ne s'était guère aventuré au-delà des plaines luxuriantes d'Aednil. Pour le rassurer, ses amis lui avaient conseillé de consulter l'ermite. Ce sage qui avait une solide réputation, vivait dans les montagnes de Roâ. À mi-parcours avant de rejoindre la mer.
+
+Idris connaissait l'ermite de réputation, il passait le plus clair de son temps à la recherche de pierres comme la zultanite. Un cristal qui avait la propriété de changer de couleur : à la lumière du jour, il pouvait être sauge vert. À la lumière incandescente, de couleur or. Et à la lueur d'une bougie de couleur rose. D'après la rumeur, l'ermite était une personne recluse qui avait étudié dans l'une des écoles du sphinx. Il en existait trois en tout : l'école de la voie de la matière, l'école de la voie du cœur et l'école de la voie de la pensée.
+
