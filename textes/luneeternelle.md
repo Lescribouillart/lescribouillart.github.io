@@ -21,3 +21,5 @@ Ne sachant que faire, Idris expliqua qu'il n'était pas cartographe. Pour obteni
 
 L'encre continua à couler jusqu'à obtenir une nouvelle réponse. "Je ne parle pas d'une carte du Royaume d'Ameyades, mais une représentation des territoires qui s'étendent aussi loin que tu seras capable de naviguer." Les réponses aux nombreux questionnements de l'architecte s'arrêtèrent ici, l'entité énigmatique ne reprit plus contact avec lui pendant les semaines qui suivirent. Pendant ce temps-là, Idris usa de tous ses arguments pour convaincre le roi de renoncer à son projet d'observatoire. 
 À la place, il lui proposa de se consacrer à une tâche encore plus prestigieuse. Celle de cartographier le monde connu.
+
+## Prologue : L'Encre de la Nouvelle Destinée.
