@@ -61,14 +61,10 @@
         
         // Sauvegarder la préférence
         localStorage.setItem('dyslexicMode', isActive);
-        
-        // Animation de confirmation sur le bouton
+
         const btn = document.querySelector('.accessibility-btn');
         if (btn) {
-            btn.style.transform = isActive ? 'scale(1.2)' : 'scale(1)';
-            setTimeout(() => {
-                btn.style.transform = '';
-            }, 300);
+            btn.setAttribute('aria-pressed', String(isActive));
         }
     }
     

@@ -1819,6 +1819,32 @@ body.index-page .intro-site-bg {
     transform: translateY(-50%);
 }
 
+.header.header--index .index-accessibility-btn {
+    display: flex;
+    position: absolute;
+    top: 50%;
+    left: 8.25rem;
+    bottom: auto;
+    width: 40px;
+    height: 40px;
+    transform: translateY(-50%);
+    border: 1px solid rgba(232, 227, 213, 0.45);
+    background: rgba(47, 46, 58, 0.45);
+    box-shadow: none;
+}
+
+.header.header--index .index-accessibility-btn:hover,
+.header.header--index .index-accessibility-btn:focus-visible {
+    border-color: var(--secondary-color);
+    background: rgba(47, 46, 58, 0.75);
+    outline: none;
+}
+
+.header.header--index .index-accessibility-btn img {
+    width: 26px;
+    height: 26px;
+}
+
 .index-language-picker summary {
     display: flex;
     align-items: center;
