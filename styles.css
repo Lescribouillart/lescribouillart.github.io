@@ -640,28 +640,30 @@ body.has-scroll-header .header-drawer-toggle {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 92px;
-    padding: 1.25rem 1.5rem;
-    color: #2f2e3a;
-    font-family: var(--font-title);
+    justify-self: center;
+    width: fit-content;
+    min-height: 0;
+    padding: 0.55rem 0.85rem;
+    color: var(--primary-color);
+    font-family: var(--font-body);
     font-size: 1rem;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.25;
     text-align: center;
     text-decoration: none;
-    background: rgba(255, 255, 255, 0.92);
-    border: 3px solid #2f2e3a;
-    border-radius: 8px;
-    box-shadow: 0 12px 30px rgba(2, 6, 23, 0.24);
-    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+    text-shadow: none;
+    background: #2f2e3a;
+    border: 0;
+    border-radius: 4px;
+    box-shadow: none;
+    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
 
 .index-video-choice:hover,
 .index-video-choice:focus-visible {
-    color: #fff;
+    color: var(--primary-color);
     background: #2f2e3a;
-    transform: translateY(-4px);
-    box-shadow: 0 16px 36px rgba(2, 6, 23, 0.32);
+    transform: translateY(-2px);
 }
 
 .index-video-choice:focus-visible {
