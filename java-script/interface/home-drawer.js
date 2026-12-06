@@ -75,15 +75,36 @@
     function initIndexVideoBehavior() {
         const video = document.getElementById('intro-video');
         const container = document.querySelector('.index-unavailable-site-trigger');
+        const choices = document.querySelector('.index-video-choices');
 
-        if (!video || !container) {
+        if (!video || !container || !choices) {
             return;
         }
 
+        let choicesRevealed = false;
+
+        function revealChoices() {
+            if (choicesRevealed) {
+                return;
+            }
+
+            choicesRevealed = true;
+            container.classList.add('blurred', 'choices-visible');
+            choices.removeAttribute('inert');
+            choices.setAttribute('aria-hidden', 'false');
+        }
+
         video.loop = false;
-        video.addEventListener('ended', function() {
-            container.classList.add('blurred');
-        }, { once: true });
+        video.addEventListener('ended', revealChoices, { once: true });
+        video.addEventListener('timeupdate', function() {
+            if (Number.isFinite(video.duration) && video.duration > 0 && video.currentTime >= video.duration - 0.15) {
+                revealChoices();
+            }
+        });
+
+        if (video.ended) {
+            revealChoices();
+        }
     }
 
     if (document.readyState === 'loading') {

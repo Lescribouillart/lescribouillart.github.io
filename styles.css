@@ -583,6 +583,7 @@ body.has-scroll-header .header-drawer-toggle {
 .index-unavailable-site-trigger {
     position: relative; /* ensure positioned ancestor for the overlay */
     overflow: hidden;
+    isolation: isolate;
 }
 
 /* Dedicated overlay element that sits exactly inside the video border.
@@ -608,6 +609,64 @@ body.has-scroll-header .header-drawer-toggle {
     background: rgba(6,10,18,0.12);
     -webkit-backdrop-filter: blur(6px) brightness(0.78);
     backdrop-filter: blur(6px) brightness(0.78);
+}
+
+.index-video-choices {
+    position: absolute;
+    top: 50%;
+    left: calc(100px + 6px);
+    right: calc(100px + 6px);
+    z-index: 10;
+    display: grid;
+    grid-template-columns: minmax(0, 420px);
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(calc(-50% + 18px));
+    transition: opacity 320ms ease, transform 320ms ease, visibility 320ms ease;
+}
+
+.index-unavailable-site-trigger.blurred .index-video-choices {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(-50%);
+}
+
+.index-video-choice {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 92px;
+    padding: 1.25rem 1.5rem;
+    color: #2f2e3a;
+    font-family: var(--font-title);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.92);
+    border: 3px solid #2f2e3a;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(2, 6, 23, 0.24);
+    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.index-video-choice:hover,
+.index-video-choice:focus-visible {
+    color: #fff;
+    background: #2f2e3a;
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(2, 6, 23, 0.32);
+}
+
+.index-video-choice:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 5px;
 }
 
 #index-video-close {
