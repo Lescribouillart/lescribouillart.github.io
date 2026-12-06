@@ -2202,10 +2202,10 @@ body > iframe.goog-te-banner-frame {
 
 .presentation-journal-icon {
     position: absolute;
-    top: 48px;
-    right: -44px;
+    top: 128px;
+    right: -254px;
     z-index: 3;
-    width: 48px;
+    width: 148px;
     height: auto;
     pointer-events: none;
     user-select: none;
@@ -3936,7 +3936,7 @@ h2.titrelegal2 {
     }
 
     .presentation-journal-icon {
-        right: -8px;
+        right: -218px;
     }
 }
 
