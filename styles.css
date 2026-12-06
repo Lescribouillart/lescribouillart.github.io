@@ -352,7 +352,7 @@ body.has-scroll-header .site-header-spacer {
     top: var(--header-color-split);
     bottom: 0;
     display: block;
-    background-image: url('images/header/journalpics.png');
+    background-image: url('images/header/journalpics.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
