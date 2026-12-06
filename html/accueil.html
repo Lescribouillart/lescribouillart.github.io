@@ -131,7 +131,9 @@
                         <img class="presentation-rootline-vertical" src="../images/header/racines-bas-header.svg" alt="">
                     </div>
                 </div>
-                <img class="presentation-journal-icon" src="../images/icons/journal.webp" alt="" aria-hidden="true">
+                <button class="presentation-journal-button" type="button" aria-label="Ouvrir le flux RSS" data-rss-trigger>
+                    <img class="presentation-journal-icon" src="../images/icons/journal.webp" alt="Ouvrir le flux RSS">
+                </button>
                 <div class="presentation">
                     <div class="presentation-bg2">
                         <div class="presentation-flex">
@@ -168,6 +170,20 @@
         </div>
     </main>
 
+    <dialog class="rss-modal" id="rss-modal" aria-labelledby="rss-modal-title">
+        <div class="rss-modal__content">
+            <button class="rss-modal__close" type="button" aria-label="Fermer la fenêtre">×</button>
+            <h2 id="rss-modal-title">Flux RSS du Scribouill'art</h2>
+            <p>Un flux RSS est un fil d'actualités en texte simple, lu par des logiciels ou des sites d'agrégation. Il permet de suivre automatiquement les nouvelles publications sans avoir à visiter le site à chaque fois.</p>
+            <label for="rss-feed-url" class="rss-modal__label">Adresse du flux :</label>
+            <div class="rss-modal__url-row">
+                <input id="rss-feed-url" type="text" value="https://lescribouillart.github.io/feed.xml" readonly>
+                <button type="button" class="rss-modal__copy" data-rss-copy>Copier</button>
+            </div>
+            <p>Vous pouvez le surveiller avec des outils comme <strong>Feedly</strong>, <strong>Inoreader</strong>, <strong>NetNewsWire</strong>, <strong>FreshRSS</strong> ou d'autres agrégateurs RSS compatibles.</p>
+        </div>
+    </dialog>
+
     <footer class="footer footer-accueil" id="page-bottom">
         <div class="container">
             <nav class="footer-nav">
@@ -192,6 +208,58 @@
     <script src="../java-script/recherche/recherche.js"></script>
     <script src="../java-script/articles/carousel.js" defer></script>
     <script src="../java-script/interface/feuillet-keynav.js"></script>
+    <script>
+        (() => {
+            const trigger = document.querySelector('[data-rss-trigger]');
+            const dialog = document.getElementById('rss-modal');
+            const closeButton = dialog?.querySelector('.rss-modal__close');
+            const copyButton = dialog?.querySelector('[data-rss-copy]');
+            const feedInput = dialog?.querySelector('#rss-feed-url');
+
+            if (!trigger || !dialog) return;
+
+            const closeDialog = () => {
+                if (typeof dialog.close === 'function' && dialog.open) {
+                    dialog.close();
+                    return;
+                }
+                dialog.removeAttribute('open');
+            };
+
+            const openDialog = () => {
+                if (typeof dialog.showModal === 'function') {
+                    dialog.showModal();
+                    return;
+                }
+                dialog.setAttribute('open', 'open');
+            };
+
+            trigger.addEventListener('click', openDialog);
+            closeButton?.addEventListener('click', closeDialog);
+            dialog.addEventListener('click', (event) => {
+                if (event.target === dialog) closeDialog();
+            });
+
+            copyButton?.addEventListener('click', async () => {
+                if (!feedInput) return;
+
+                const originalLabel = copyButton.textContent;
+
+                try {
+                    await navigator.clipboard.writeText(feedInput.value);
+                    copyButton.textContent = 'Copié !';
+                } catch (error) {
+                    feedInput.focus();
+                    feedInput.select();
+                    copyButton.textContent = 'Sélectionné';
+                }
+
+                window.setTimeout(() => {
+                    copyButton.textContent = originalLabel;
+                }, 1400);
+            });
+        })();
+    </script>
 </body>
 </html>
 
