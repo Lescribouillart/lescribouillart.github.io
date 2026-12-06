@@ -3621,8 +3621,8 @@ h2.titrelegal2 {
 .carousel-container-in-presentation {
     flex: 1;
     overflow: hidden;
-    border: 6px solid #2f2e3a;
-    border-radius: 5px;
+    border: 0;
+    border-radius: 6px;
     box-sizing: border-box;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     min-height: 0;
