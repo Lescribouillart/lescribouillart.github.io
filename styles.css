@@ -2200,6 +2200,17 @@ body > iframe.goog-te-banner-frame {
     transform-origin: center top;
 }
 
+.presentation-journal-icon {
+    position: absolute;
+    top: 48px;
+    right: -44px;
+    z-index: 3;
+    width: 48px;
+    height: auto;
+    pointer-events: none;
+    user-select: none;
+}
+
 .presentation-rootline-clone-piece {
     position: absolute;
     top: 0;
@@ -3922,6 +3933,10 @@ h2.titrelegal2 {
 @media (max-width: 1400px) {
     .left-body-carousel {
         display: none;
+    }
+
+    .presentation-journal-icon {
+        right: -8px;
     }
 }
 
