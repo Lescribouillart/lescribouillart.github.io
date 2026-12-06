@@ -4207,6 +4207,14 @@ a.highlight-blue {
     border-top-color: var(--bg-color);
 }
 
+.footer.footer-index .footer-link {
+    color: var(--primary-color);
+}
+
+.footer.footer-index .footer-copyright {
+    margin-top: 1rem;
+}
+
 .footer.footer-accueil {
     position: relative;
     background: linear-gradient(
