@@ -593,8 +593,8 @@ body.has-scroll-header .header-drawer-toggle {
     position: absolute;
     /* account for container horizontal padding (100px) and video border (6px) */
     top: 6px;
-    left: calc(100px + 6px);
-    right: calc(100px + 6px);
+    left: 6px;
+    right: 6px;
     bottom: 6px;
     pointer-events: none;
     z-index: 3; /* above video (1) but below button (6) */
@@ -614,8 +614,8 @@ body.has-scroll-header .header-drawer-toggle {
 .index-video-choices {
     position: absolute;
     top: 50%;
-    left: calc(100px + 6px);
-    right: calc(100px + 6px);
+    left: 6px;
+    right: 6px;
     z-index: 10;
     display: grid;
     grid-template-columns: minmax(0, 420px);
@@ -2065,8 +2065,10 @@ body > iframe.goog-te-banner-frame {
     justify-content: center;
     align-items: center;
     position: relative;
-    min-height: calc(100vh - 160px);
+    min-height: 0;
     width: 100%;
+    padding: 16px clamp(16px, 3vw, 48px);
+    box-sizing: border-box;
     overflow: hidden;
 }
 
@@ -2074,12 +2076,14 @@ body > iframe.goog-te-banner-frame {
     position: relative;
     background: transparent;
     border: 0;
-    padding: 0 100px;
+    padding: 0;
     box-sizing: border-box;
     cursor: pointer;
     display: block;
-    width: 100%;
-    height: 100%;
+    width: min(1200px, calc((100svh - 212px) * 16 / 9));
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
     border-radius: 5px;
     overflow: hidden;
 }
@@ -2093,7 +2097,8 @@ body > iframe.goog-te-banner-frame {
     display: block;
     opacity: 1;
     width: 100%;
-    height: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
     max-width: none;
     object-fit: cover;
     border-radius: 5px;
@@ -2105,8 +2110,7 @@ body > iframe.goog-te-banner-frame {
 .index-video-close {
     position: absolute;
     top: 12px;
-    /* position inside the video area: account for container horizontal padding (100px) and video border (6px) */
-    right: calc(12px + 100px + 6px);
+    right: 18px;
     z-index: 4;
     background: #fff;
     color: #2f2e3a;
@@ -3605,9 +3609,12 @@ h2.titrelegal2 {
 .carousel-container-in-presentation {
     flex: 1;
     overflow: hidden;
-    border-radius: 6px;
+    border: 6px solid #2f2e3a;
+    border-radius: 5px;
+    box-sizing: border-box;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     min-height: 0;
+    background: #2f2e3a;
 }
 
 .left-body-carousel .carousel-button {
@@ -3653,6 +3660,11 @@ h2.titrelegal2 {
 .left-body-carousel .carousel-image-wrapper {
     height: 220px;
     overflow: hidden;
+}
+
+.left-body-carousel .carousel-card {
+    border: 0;
+    border-radius: 0;
 }
 
 .left-body-carousel .carousel-image {
@@ -4205,6 +4217,7 @@ a.highlight-blue {
 .footer.footer-index {
     background: var(--bg-color);
     border-top-color: var(--bg-color);
+    padding: 1rem 0;
 }
 
 .footer.footer-index .footer-link {
@@ -4212,7 +4225,22 @@ a.highlight-blue {
 }
 
 .footer.footer-index .footer-copyright {
-    margin-top: 1rem;
+    margin-top: 0.65rem;
+}
+
+body.index-page {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.index-page .header,
+body.index-page .footer {
+    flex-shrink: 0;
+}
+
+body.index-page .index-construction-main {
+    flex: 1 1 auto;
 }
 
 .footer.footer-accueil {
