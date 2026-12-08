@@ -164,11 +164,11 @@ document.addEventListener('DOMContentLoaded', function() {
         const normalizedSrc = (src || '').toLowerCase();
 
         return [
-            'images/header/',
-            'images/logo/',
+            'images/en-tete/',
+            'images/identite/',
             'images/icons/',
-            'images/inclusif/',
-            'images/info/',
+            'images/accessibilite/',
+            'images/contact/',
             'racines-bas-header',
             'scribouillart.webp',
             'dislexie'

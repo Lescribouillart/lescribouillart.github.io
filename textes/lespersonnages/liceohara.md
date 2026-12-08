@@ -1,5 +1,5 @@
 <figure class="article-figure-left">
-	<img src="../images/personnages/Liceohara/Liceohara.webp" alt="Portrait de Lice Ohara">
+	<img src="../images/personnages/lice-ohara/lice-ohara.webp" alt="Portrait de Lice Ohara">
 	<figcaption></figcaption>
 </figure>
 
@@ -27,7 +27,7 @@ Lice Ohara est la denière à avoir occupé le poste de responsable du CERF jusq
 	<p><a href="" class="highlight-blue character-label label-qualite">Qualité :</a> elle a le don pour plaire aux gens grâce à son enthousiasme et sa manière de concevoir le monde.</p>
 	<p><a href="" class="highlight-blue character-label label-defauts">Défauts :</a> elle a tendance à ne jamais en compte ce qui est négatif. Elle se contente de laisser le problème de côté, en attendant qu'il se résolve tout seul. Ou que quelqu'un veuille bien s'en charger.</p>
 	<div class="character-notes-separator" aria-hidden="true">
-		<img src="../images/header/racines-bas-header.svg" alt="">
+		<img src="../images/en-tete/racines-bas-header.svg" alt="">
 	</div>
 	<p><a href="" class="highlight-blue character-label label-premiere-approche">Première approche :</a> lors d'une première rencontre vous ne pourrez pas placer un mot. Rencontrer de nouvelles personnes la met parfois mal à l'aise.</p>
 	<p><a href="" class="highlight-blue character-label label-comportement">Comportement habituel :</a> habituellement, il est difficile de retenir son attention. Sauf quand vous avez un intérêt pour elle. Ses journées sont très chargées, il n'y a pas la place pour les futilités.</p>

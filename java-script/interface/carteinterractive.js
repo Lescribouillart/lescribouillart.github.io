@@ -22,7 +22,7 @@
 			const image = new Image();
 			image.onload = () => resolve(image);
 			image.onerror = () => reject(new Error('Impossible de charger planete.webp'));
-			image.src = '../images/Map/planete.webp';
+			image.src = '../images/cartes/planete.webp';
 		});
 	}
 
@@ -306,14 +306,14 @@
 		const updateStatus = createStatusUpdater(statusNode);
 		const franceView = {
 			title: 'Carte de la France',
-			imageSrc: '../images/Map/france/francefull.webp',
+			imageSrc: '../images/cartes/france/francefull.webp',
 			alt: 'Carte de la France'
 		};
 
 		// Vue du plan de la ville d'Écluselac (ouverte depuis le point rouge sur la carte de France)
 		const ecluselacView = {
 			title: 'Plan d\'Écluselac',
-			imageSrc: '../images/Map/ecluselac/carte-ecluselac.webp',
+			imageSrc: '../images/cartes/ecluselac/carte-ecluselac.webp',
 			alt: 'Plan d\'Écluselac'
 		};
 		let progressAnimationFrameId = 0;

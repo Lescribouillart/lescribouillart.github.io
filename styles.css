@@ -203,7 +203,7 @@ html.book-loading {
 }
 
 body {
-    background: url('./images/background.webp') repeat;
+    background: url('./images/arriere-plans/murdebriquebleu.webp') repeat;
     font-family: var(--font-body);
 }
 
@@ -352,7 +352,7 @@ body.has-scroll-header .site-header-spacer {
     top: var(--header-color-split);
     bottom: 0;
     display: block;
-    background-image: url('images/header/journalpics.webp');
+    background-image: url('images/en-tete/journalpics.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -415,7 +415,7 @@ body.has-scroll-header .site-header-spacer {
     height: 180px;
     /* Illustration restaurée sans gradients ni ombres pour éviter les lignes
        - on affiche uniquement l'image, centrée et redimensionnée */
-    background-image: url('images/fondmain/arbremonde2.webp');
+    background-image: url('images/arriere-plans/arbremonde2.webp');
     background-position: center 75%;
     background-repeat: no-repeat;
     background-size: 100% auto;
@@ -1778,7 +1778,7 @@ body.search-page.search-page-scrolled .search-buttons-container {
     width: 50px;
     height: 50px;
     transform: translateX(-50%);
-    background: url('images/navigation/curseur.svg') center / contain no-repeat;
+    background: url('images/interface/curseur.svg') center / contain no-repeat;
     pointer-events: none;
     z-index: 5;
 }
@@ -1793,7 +1793,7 @@ body.search-page.search-page-scrolled .search-buttons-container {
 }
 
 main {
-    background-image: url('./images/fondmain/murdebriquebleu.webp');
+    background-image: url('./images/arriere-plans/murdebriquebleu.webp');
     background-repeat: repeat;
     background-position: center top;
     background-size: auto;
@@ -2234,7 +2234,7 @@ body > iframe.goog-te-banner-frame {
     padding: 0.75rem;
     border: 0;
     border-radius: 18px;
-    background: url("images/header/journalpics.webp") center / cover no-repeat;
+    background: url("images/en-tete/journalpics.webp") center / cover no-repeat;
     color: #f7f0e0;
     box-shadow: 0 28px 70px rgba(8, 8, 12, 0.52);
 }
@@ -3137,7 +3137,7 @@ html.book-ready .book-main {
     padding: 0;
     border: none;
     border-radius: 12px;
-    background: rgba(232, 232, 232, 0.92) url('../images/icons/plein-ecran.webp') center / 20px 20px no-repeat;
+    background: rgba(232, 232, 232, 0.92) url('./images/interface/plein-ecran.webp') center / 20px 20px no-repeat;
     cursor: pointer;
     box-shadow: 0 10px 22px rgba(0, 0, 0, 0.28);
     backdrop-filter: blur(8px);
@@ -3472,7 +3472,7 @@ html.book-ready .book-main {
     padding: 0;
     border: none;
     border-radius: 12px;
-    background: rgba(232, 232, 232, 0.28) url('../images/icons/plein-ecran.webp') center / 20px 20px no-repeat;
+    background: rgba(232, 232, 232, 0.28) url('./images/interface/plein-ecran.webp') center / 20px 20px no-repeat;
     cursor: pointer;
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
     backdrop-filter: blur(2px);
@@ -4044,7 +4044,7 @@ h2.titrelegal2 {
     height: 22px;
     border: none;
     border-radius: 0;
-    background: url('images/icons/newsletter.webp') center / contain no-repeat;
+    background: url('images/accueil/newsletter.webp') center / contain no-repeat;
     opacity: 0.72;
     top: 0;
 }
@@ -4056,7 +4056,7 @@ h2.titrelegal2 {
 }
 
 .carousel-indicator:first-child.active {
-    background: url('images/icons/newsletter.webp') center / contain no-repeat;
+    background: url('images/accueil/newsletter.webp') center / contain no-repeat;
     border-color: transparent;
     opacity: 1;
     filter: drop-shadow(0 0 8px rgba(123, 163, 216, 0.45));
@@ -4311,7 +4311,7 @@ a.highlight-blue {
 }
 
 .character-card-media-lice {
-    background-image: url('./images/personnages/Liceohara/Liceohara.webp');
+    background-image: url('./images/personnages/lice-ohara/lice-ohara.webp');
     background-position: center calc(12% + 20px);
     background-repeat: no-repeat;
     background-size: 185%;
@@ -5001,7 +5001,7 @@ body.index-page .index-construction-main {
     background-image:
         linear-gradient(180deg, rgba(255, 250, 236, 0.26) 0%, rgba(255, 250, 236, 0.06) 34%, rgba(126, 96, 54, 0.1) 70%, rgba(67, 44, 23, 0.2) 100%),
         linear-gradient(90deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.08) 28%, rgba(108, 83, 49, 0.12) 72%, rgba(43, 28, 15, 0.24) 100%),
-        url('./images/textures/texturecorde.webp');
+        url('./images/articles/decors/texturecorde.webp');
     background-position: center, center, center top;
     background-repeat: no-repeat, no-repeat, repeat-y;
     background-size: 100% 100%, 100% 100%, var(--article-eyelet-rope-texture-size);
@@ -5028,7 +5028,7 @@ body.index-page .index-construction-main {
     background-image:
         linear-gradient(180deg, rgba(255, 248, 232, 0.22) 0%, rgba(255, 248, 232, 0.04) 45%, rgba(66, 44, 24, 0.22) 100%),
         linear-gradient(90deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.06) 30%, rgba(50, 34, 19, 0.2) 100%),
-        url('./images/textures/texturecorde.webp');
+        url('./images/articles/decors/texturecorde.webp');
     background-position: center, center, center top;
     background-repeat: no-repeat, no-repeat, repeat-y;
     background-size: 100% 100%, 100% 100%, var(--article-eyelet-rope-texture-size);
@@ -5402,7 +5402,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/age.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/age.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-cheveux::before {
     content: '';
@@ -5410,7 +5410,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/cheveux.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/cheveux.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-yeux::before {
     content: '';
@@ -5418,7 +5418,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/yeux.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/yeux.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-taille::before {
     content: '';
@@ -5426,7 +5426,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/taille.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/taille.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-poids::before {
     content: '';
@@ -5434,7 +5434,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/poids.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/poids.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-main::before {
     content: '';
@@ -5442,7 +5442,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/main.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/main.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-allure::before {
     content: '';
@@ -5450,7 +5450,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/masque.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/masque.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-demarche::before {
     content: '';
@@ -5458,7 +5458,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/demarche.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/demarche.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-personnalite::before {
     content: '';
@@ -5466,7 +5466,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/personnalite.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/personnalite.webp') center / 14px 14px no-repeat;
 }
 
 .article-body .character-label.label-style::before {
@@ -5475,7 +5475,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/vetement.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/vetement.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-qualite::before {
     content: '';
@@ -5483,7 +5483,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/qualite.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/qualite.webp') center / 14px 14px no-repeat;
 }
 
 .article-body .character-label.label-defauts::before {
@@ -5492,7 +5492,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/defaut.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/defaut.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-premiere-approche::before {
     content: '';
@@ -5500,7 +5500,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/approche.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/approche.webp') center / 14px 14px no-repeat;
 }
 
 .article-body .character-label.label-comportement::before {
@@ -5509,7 +5509,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/comportement.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/comportement.webp') center / 14px 14px no-repeat;
 }
 .article-body .character-label.label-aime::before {
     content: '';
@@ -5517,7 +5517,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/jaime.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/jaime.webp') center / 14px 14px no-repeat;
 }
 
 .article-body .character-label.label-naime-pas::before {
@@ -5526,7 +5526,7 @@ body.index-page .index-construction-main {
     height: 14px;
     padding: 2px;
     box-sizing: content-box;
-    background: #e0e0e0 url('./images/icons/iconesfiche/jaimepas.webp') center / 14px 14px no-repeat;
+    background: #e0e0e0 url('./images/icons/fiches-personnages/jaimepas.webp') center / 14px 14px no-repeat;
 }
 
 .article-body .character-label:is(
@@ -5923,8 +5923,8 @@ body.index-page .index-construction-main {
     right: 15px;
     z-index: 3; /* s'assurer que l'icône reste au-dessus de la bande */
     box-shadow: 0 1px 2px rgba(0,0,0,0.25);
-    -webkit-mask: url('images/icons/boutonretour.webp') no-repeat center / contain;
-    mask: url('images/icons/boutonretour.webp') no-repeat center / contain;
+    -webkit-mask: url('images/interface/boutonretour.webp') no-repeat center / contain;
+    mask: url('images/interface/boutonretour.webp') no-repeat center / contain;
 }
 
 .sr-only {
@@ -6622,7 +6622,7 @@ body.dyslexic-mode .highlight-blue {
 }
 
 body.dyslexic-mode main {
-    background-image: url('./images/fondmain/murdebriquebleu.webp') !important;
+    background-image: url('./images/arriere-plans/murdebriquebleu.webp') !important;
     background-repeat: repeat-y !important;
     background-position: center top !important;
     background-size: cover !important;

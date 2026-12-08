@@ -27,7 +27,7 @@ Pierre Debrask est l'architecte du barrage le Serre-Étoile.
 	<p><a href="" class="highlight-blue character-label label-qualite">Qualité :</a> très rigoureux et compétant dans son travil, il n'en demeure pas moins créatif. Malgré sa charge de travail, il trouve toujours le temps pour sa famille. Il a certains talent pour convaincre ses partenaires quand il monte un projet. Ce qui n'est pas le cas avec ses enfant qui lui mène la vie dur.</p>
 	<p><a href="" class="highlight-blue character-label label-defauts">Défauts :</a> ses exigences peuvent être assez elevés, on peut le comparé certaine fois à une personne autoritaire. Les personnes qui n'ont pas confience en eux n'ont pas de place à ses côté. C'est unr partie de sa personnalité où son égo prend de la place, car il estime qu'il vaut mieux que ça. Il partage très difficilement ses réussites bien qu'il ait besoin des autres pour les accomplir.</p>
 	<div class="character-notes-separator" aria-hidden="true">
-		<img src="../images/header/racines-bas-header.svg" alt="">
+		<img src="../images/en-tete/racines-bas-header.svg" alt="">
 	</div>
 	<p><a href="" class="highlight-blue character-label label-premiere-approche">Première approche :</a> il vous sondera de la tête aux pieds, la conversation pourait être assez pénible.</p>
 	<p><a href="" class="highlight-blue character-label label-comportement">Comportement habituel :</a> il se lève très tôt le matin pour promener ses chiens et préparer sa journée.</p>
