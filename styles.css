@@ -2250,6 +2250,24 @@ body > iframe.goog-te-banner-frame {
     transform-origin: center top;
 }
 
+.presentation-newsletter-tab {
+    position: absolute;
+    top: -48px;
+    right: -274px;
+    z-index: 3;
+    width: 200px;
+    box-sizing: border-box;
+    padding: 0.5rem 0.75rem;
+    color: var(--primary-color);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    background: #3a3944;
+    border-radius: 0 0 5px 5px;
+}
+
 .presentation-journal-button {
     position: absolute;
     top: 128px;
