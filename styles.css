@@ -618,7 +618,7 @@ body.has-scroll-header .header-drawer-toggle {
     right: 6px;
     z-index: 10;
     display: grid;
-    grid-template-columns: minmax(0, 240px);
+    grid-template-columns: minmax(0, 300px);
     justify-content: center;
     gap: 1rem;
     padding: 1.5rem;
@@ -640,6 +640,7 @@ body.has-scroll-header .header-drawer-toggle {
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 0.5rem;
     justify-self: center;
     box-sizing: border-box;
     width: 100%;
@@ -658,6 +659,17 @@ body.has-scroll-header .header-drawer-toggle {
     border-radius: 4px;
     box-shadow: none;
     transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.index-video-choice-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+.index-video-choice span {
+    white-space: nowrap;
 }
 
 .index-video-choice:hover,
