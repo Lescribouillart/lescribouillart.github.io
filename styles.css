@@ -3849,7 +3849,7 @@ h2.titrelegal2 {
 
 .carousel-indicators-in-presentation {
     position: absolute;
-    top: calc(220px - 34px);
+    top: 366px;
     left: 0;
     right: 0;
     z-index: 2;
