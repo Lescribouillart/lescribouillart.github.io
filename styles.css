@@ -637,15 +637,15 @@ body.has-scroll-header .header-drawer-toggle {
 }
 
 .index-video-choice {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 52px;
     align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
     justify-self: center;
     box-sizing: border-box;
     width: 100%;
     min-height: 2.75rem;
-    padding: 0.7rem 1rem;
+    padding: 0;
+    overflow: hidden;
     color: var(--primary-color);
     font-family: var(--font-body);
     font-size: 1rem;
@@ -664,11 +664,18 @@ body.has-scroll-header .header-drawer-toggle {
 .index-video-choice-icon {
     width: 24px;
     height: 24px;
+    padding: 14px;
     object-fit: contain;
-    flex: 0 0 auto;
+    box-sizing: content-box;
+    justify-self: stretch;
+    align-self: stretch;
+    display: block;
+    background: #2f2e3a;
+    border-left: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .index-video-choice span {
+    padding: 0.7rem 1rem;
     white-space: nowrap;
 }
 
