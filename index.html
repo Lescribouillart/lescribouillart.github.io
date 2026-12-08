@@ -73,18 +73,18 @@
 
     <main class="index-construction-main">
         <div
-            class="index-unavailable-site-trigger"
+            class="index-unavailable-site-trigger blurred choices-visible"
             aria-label="Site indisponible pour le moment"
             data-i18n-aria="unavailable"
             style="position:relative;"
         >
-            <video id="intro-video" autoplay muted playsinline>
+            <video id="intro-video" muted playsinline preload="auto">
                 <source src="videos/vidaccueil.webm" type="video/webm">
                 <source src="videos/vidaccueil.mp4" type="video/mp4">
                 <img src="images/icons/construction.webp" alt="Illustration chantier du site" width="262" data-i18n-alt="constructionArt">
             </video>
             <div class="video-overlay" aria-hidden="true"></div>
-            <nav class="index-video-choices" aria-label="Choisir votre parcours" aria-hidden="true" inert>
+            <nav class="index-video-choices" aria-label="Choisir votre parcours" aria-hidden="false">
                 <a class="index-video-choice" href="html/listage-articles.html">
                     <span>Vous venez ici pour lire</span>
                     <img class="index-video-choice-icon" src="images/accueil/oeil-violet.webp" alt="" aria-hidden="true">

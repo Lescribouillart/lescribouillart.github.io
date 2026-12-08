@@ -68,7 +68,7 @@
     document.head.appendChild(script);
 })();
 
-// Gestion de la fin de vidéo sur index.html
+// Lecture de la vidéo et redirection depuis index.html
 (function () {
     'use strict';
 
@@ -81,30 +81,45 @@
             return;
         }
 
-        let choicesRevealed = false;
+        const choiceLinks = choices.querySelectorAll('.index-video-choice');
+        let destination = null;
+        let redirected = false;
 
-        function revealChoices() {
-            if (choicesRevealed) {
+        function redirectToDestination() {
+            if (redirected || !destination) {
                 return;
             }
 
-            choicesRevealed = true;
-            container.classList.add('blurred', 'choices-visible');
-            choices.removeAttribute('inert');
-            choices.setAttribute('aria-hidden', 'false');
+            redirected = true;
+            window.location.assign(destination);
+        }
+
+        function startVideo(event) {
+            event.preventDefault();
+            destination = event.currentTarget.href;
+            container.classList.remove('blurred', 'choices-visible');
+            choices.setAttribute('inert', '');
+            choices.setAttribute('aria-hidden', 'true');
+            video.currentTime = 0;
+            const playback = video.play();
+
+            if (playback && typeof playback.catch === 'function') {
+                playback.catch(redirectToDestination);
+            }
         }
 
         video.loop = false;
-        video.addEventListener('ended', revealChoices, { once: true });
+        video.pause();
+        video.addEventListener('ended', redirectToDestination, { once: true });
+        video.addEventListener('error', redirectToDestination, { once: true });
         video.addEventListener('timeupdate', function() {
             if (Number.isFinite(video.duration) && video.duration > 0 && video.currentTime >= video.duration - 0.15) {
-                revealChoices();
+                redirectToDestination();
             }
         });
-
-        if (video.ended) {
-            revealChoices();
-        }
+        choiceLinks.forEach(function(link) {
+            link.addEventListener('click', startVideo);
+        });
     }
 
     if (document.readyState === 'loading') {
