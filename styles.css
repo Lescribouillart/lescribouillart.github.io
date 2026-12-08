@@ -2230,10 +2230,10 @@ body > iframe.goog-te-banner-frame {
 .rss-modal {
     width: min(90vw, 560px);
     margin: auto;
-    padding: 0;
+    padding: 0.75rem;
     border: 0;
     border-radius: 18px;
-    background: #2f2e3a;
+    background: url("images/header/journalpics.webp") center / cover no-repeat;
     color: #f7f0e0;
     box-shadow: 0 28px 70px rgba(8, 8, 12, 0.52);
 }
@@ -2246,6 +2246,8 @@ body > iframe.goog-te-banner-frame {
 .rss-modal__content {
     position: relative;
     padding: 1.5rem 1.5rem 1.25rem;
+    border-radius: 10px;
+    background: #2f2e3a;
 }
 
 .rss-modal__close {
