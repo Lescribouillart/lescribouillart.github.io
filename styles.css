@@ -2206,7 +2206,7 @@ body > iframe.goog-te-banner-frame {
     top: 128px;
     right: -254px;
     z-index: 3;
-    width: 148px;
+    width: 168px;
     height: auto;
     padding: 0;
     border: 0;
@@ -2222,7 +2222,7 @@ body > iframe.goog-te-banner-frame {
 
 .presentation-journal-icon {
     display: block;
-    width: 148px;
+    width: 200px;
     height: auto;
     pointer-events: none;
     user-select: none;
