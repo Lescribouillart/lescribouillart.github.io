@@ -67,18 +67,38 @@ function renderCarousel() {
         articleCard.className = 'carousel-item';
         const articleUrl = buildArticlePageUrl(article.id);
         const articleImage = normalizeAssetPath(article.image);
+        const articleNumber = String(article.id).padStart(2, '0');
+        const articleDate = article.date || 'Prochaine parution';
+        const articleAuthor = article.author || 'La rédaction';
         articleCard.innerHTML = `
-            <a href="${articleUrl}" class="carousel-card">
-                ${article.image ? `
-                <div class="carousel-image-wrapper">
-                    <img src="${articleImage}" alt="${article.title}" class="carousel-image">
+            <a href="${articleUrl}" class="carousel-card carousel-card-newspaper">
+                <div class="carousel-newspaper-masthead">
+                    <span class="carousel-newspaper-title">Le Scribouill'art</span>
+                    <span class="carousel-newspaper-edition">Édition n° ${articleNumber}</span>
                 </div>
-                ` : ''}
-                <div class="carousel-content">
+                <div class="carousel-newspaper-meta">
                     <span class="carousel-category">${article.category}</span>
-                    <h3 class="carousel-title-article">${article.title}</h3>
-                    ${article.date ? `<p class="carousel-date">${article.date}</p>` : ''}
-                    <p class="carousel-excerpt">${article.excerpt}</p>
+                    <span class="carousel-date">${articleDate}</span>
+                </div>
+                <div class="carousel-newspaper-lead">
+                    ${article.image ? `
+                        <figure class="carousel-image-wrapper">
+                            <img src="${articleImage}" alt="" class="carousel-image">
+                            <figcaption>À lire dans cette édition</figcaption>
+                        </figure>
+                    ` : `
+                        <div class="carousel-newspaper-placeholder" aria-hidden="true">
+                            <span>${articleNumber}</span>
+                            <strong>À paraître</strong>
+                        </div>
+                    `}
+                    <div class="carousel-content">
+                        <h3 class="carousel-title-article">${article.title}</h3>
+                        <p class="carousel-excerpt">${article.excerpt}</p>
+                    </div>
+                </div>
+                <div class="carousel-newspaper-footer">
+                    <span class="carousel-newspaper-author">Par ${articleAuthor}</span>
                     <span class="carousel-link">Lire l'article</span>
                 </div>
             </a>
