@@ -618,7 +618,7 @@ body.has-scroll-header .header-drawer-toggle {
     right: 6px;
     z-index: 10;
     display: grid;
-    grid-template-columns: minmax(0, 420px);
+    grid-template-columns: minmax(0, 240px);
     justify-content: center;
     gap: 1rem;
     padding: 1.5rem;
@@ -641,9 +641,10 @@ body.has-scroll-header .header-drawer-toggle {
     align-items: center;
     justify-content: center;
     justify-self: center;
-    width: fit-content;
-    min-height: 0;
-    padding: 0.55rem 0.85rem;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.7rem 1rem;
     color: var(--primary-color);
     font-family: var(--font-body);
     font-size: 1rem;
