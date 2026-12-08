@@ -4093,7 +4093,7 @@ h2.titrelegal2 {
     height: 22px;
     border: none;
     border-radius: 0;
-    background: url('images/accueil/newsletter.webp') center / contain no-repeat;
+    background: url('images/icons/journal.webp') center / contain no-repeat;
     opacity: 0.72;
     top: 0;
 }
@@ -4105,7 +4105,7 @@ h2.titrelegal2 {
 }
 
 .carousel-indicator:first-child.active {
-    background: url('images/accueil/newsletter.webp') center / contain no-repeat;
+    background: url('images/icons/journal.webp') center / contain no-repeat;
     border-color: transparent;
     opacity: 1;
     filter: drop-shadow(0 0 8px rgba(123, 163, 216, 0.45));
