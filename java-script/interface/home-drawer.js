@@ -76,8 +76,9 @@
         const video = document.getElementById('intro-video');
         const container = document.querySelector('.index-unavailable-site-trigger');
         const choices = document.querySelector('.index-video-choices');
+        const skipButton = document.querySelector('.index-video-skip');
 
-        if (!video || !container || !choices) {
+        if (!video || !container || !choices || !skipButton) {
             return;
         }
 
@@ -100,6 +101,7 @@
             container.classList.remove('blurred', 'choices-visible');
             choices.setAttribute('inert', '');
             choices.setAttribute('aria-hidden', 'true');
+            skipButton.hidden = false;
             video.currentTime = 0;
             const playback = video.play();
 
@@ -120,6 +122,7 @@
         choiceLinks.forEach(function(link) {
             link.addEventListener('click', startVideo);
         });
+        skipButton.addEventListener('click', redirectToDestination);
     }
 
     if (document.readyState === 'loading') {

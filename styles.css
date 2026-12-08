@@ -689,6 +689,38 @@ body.has-scroll-header .header-drawer-toggle {
     outline-offset: 5px;
 }
 
+.index-video-skip {
+    position: absolute;
+    right: 22px;
+    bottom: 20px;
+    z-index: 11;
+    padding: 0.4rem 0.75rem;
+    color: rgba(255, 255, 255, 0.88);
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    letter-spacing: 0.03em;
+    background: rgba(47, 46, 58, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.42);
+    border-radius: 4px;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+}
+
+.index-video-skip:hover,
+.index-video-skip:focus-visible {
+    color: #fff;
+    background: rgba(47, 46, 58, 0.68);
+}
+
+.index-video-skip:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.85);
+    outline-offset: 3px;
+}
+
+.index-video-skip[hidden] {
+    display: none;
+}
+
 #index-video-close {
     transition: opacity 220ms ease, transform 220ms ease;
     opacity: 1;
