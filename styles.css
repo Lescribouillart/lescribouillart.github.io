@@ -2231,9 +2231,9 @@ body > iframe.goog-te-banner-frame {
     width: min(90vw, 560px);
     margin: auto;
     padding: 0;
-    border: 1px solid rgba(234, 208, 151, 0.4);
+    border: 0;
     border-radius: 18px;
-    background: rgba(25, 24, 26, 0.96);
+    background: #2f2e3a;
     color: #f7f0e0;
     box-shadow: 0 28px 70px rgba(8, 8, 12, 0.52);
 }
@@ -2254,7 +2254,7 @@ body > iframe.goog-te-banner-frame {
     right: 0.9rem;
     width: 2rem;
     height: 2rem;
-    border: 1px solid rgba(234, 208, 151, 0.36);
+    border: 0;
     border-radius: 50%;
     background: rgba(255, 255, 255, 0.03);
     color: #f7f0e0;
@@ -2292,7 +2292,7 @@ body > iframe.goog-te-banner-frame {
     flex: 1;
     min-width: 0;
     padding: 0.8rem 0.9rem;
-    border: 1px solid rgba(234, 208, 151, 0.32);
+    border: 0;
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.04);
     color: #f7f0e0;
@@ -2301,7 +2301,7 @@ body > iframe.goog-te-banner-frame {
 
 .rss-modal__copy {
     padding: 0.8rem 1rem;
-    border: 1px solid rgba(234, 208, 151, 0.45);
+    border: 0;
     border-radius: 10px;
     background: rgba(123, 163, 216, 0.2);
     color: #f7f0e0;
@@ -2313,7 +2313,7 @@ body > iframe.goog-te-banner-frame {
 .rss-modal__copy:focus-visible,
 .rss-modal__close:hover,
 .rss-modal__close:focus-visible {
-    border-color: rgba(234, 208, 151, 0.8);
+    border-color: transparent;
     filter: brightness(1.08);
 }
 
