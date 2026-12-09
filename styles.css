@@ -291,13 +291,7 @@ select {
    HEADER & NAVIGATION
    ======================================== */
 .header {
-    background: linear-gradient(
-        to bottom,
-        #2f2e3a 0,
-        #2f2e3a var(--header-color-split),
-        var(--header-bottom-bg) var(--header-color-split),
-        var(--header-bottom-bg) 100%
-    ) !important;
+    background: url('images/en-tete/journalpics.webp') center / cover no-repeat !important;
     border-bottom: none !important;
     position: relative;
     overflow: visible;
@@ -347,16 +341,7 @@ body.has-scroll-header .site-header-spacer {
 }
 
 .header::after {
-    left: 0;
-    right: 0;
-    top: var(--header-color-split);
-    bottom: 0;
-    display: block;
-    background-image: url('images/en-tete/journalpics.webp');
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    z-index: 0;
+    display: none;
 }
 
 .header.header--index::after {
