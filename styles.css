@@ -3941,11 +3941,13 @@ h2.titrelegal2 {
 }
 
 .left-body-carousel .carousel-newspaper-meta .carousel-date {
-    max-width: 145px;
+    max-width: none;
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: 0.54rem;
+    font-size: 0.58rem;
     color: #54505a;
     text-align: right;
+    letter-spacing: -0.025em;
+    white-space: nowrap;
 }
 
 .carousel-newspaper-lead {
