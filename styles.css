@@ -5468,8 +5468,17 @@ body.index-page .index-construction-main {
 
 .article-card-newspaper .carousel-excerpt-continuation {
     grid-column: 1 / -1;
+    max-height: 9.45rem;
     -webkit-line-clamp: unset;
     line-clamp: unset;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+    transition: -webkit-mask-image 0.2s ease, mask-image 0.2s ease;
+}
+
+.article-card-newspaper:hover .carousel-excerpt-continuation {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 82%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 82%, transparent 100%);
 }
 
 .article-card-newspaper .carousel-link {
