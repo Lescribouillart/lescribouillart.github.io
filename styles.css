@@ -309,7 +309,9 @@ select {
 /* Le header compact de l'index conserve sa couleur unie. */
 body.index-page .header.header--index,
 body.has-scroll-header .header.header--index {
-    background: var(--index-header-bg, #2f2e3a) !important;
+    background:
+        linear-gradient(rgba(47, 46, 58, 0.18), rgba(47, 46, 58, 0.18)),
+        url('images/en-tete/journalpics.webp') center / cover no-repeat !important;
 }
 
 body.has-scroll-header .header {
@@ -1865,7 +1867,7 @@ main {
 /* === Overrides pour la page d'accueil (index.html) ===
    Masque le bandeau intro (texte + bande claire) et retire
    l'image d'arrière-plan ajoutée via .header .container::before
-   afin que l'en-tête d'accueil n'affiche que son fond (--index-header-bg). */
+   afin que l'en-tête de l'index affiche uniquement son visuel journal. */
 body.index-page .intro-site-bg {
     display: none;
 }
@@ -1895,7 +1897,7 @@ body.index-page .intro-site-bg {
     border: 1px solid rgba(232, 227, 213, 0.45);
     border-radius: 18px;
     color: var(--primary-color);
-    background: rgba(47, 46, 58, 0.45);
+    background: #2f2e3a;
     font-weight: 700;
     text-decoration: none;
     transition: background-color 0.2s ease, border-color 0.2s ease;
@@ -1904,7 +1906,7 @@ body.index-page .intro-site-bg {
 .index-login-button:hover,
 .index-login-button:focus-visible {
     border-color: var(--secondary-color);
-    background: rgba(47, 46, 58, 0.75);
+    background: #2f2e3a;
     outline: none;
 }
 
@@ -1926,14 +1928,14 @@ body.index-page .intro-site-bg {
     height: 40px;
     transform: translateY(-50%);
     border: 1px solid rgba(232, 227, 213, 0.45);
-    background: rgba(47, 46, 58, 0.45);
+    background: #2f2e3a;
     box-shadow: none;
 }
 
 .header.header--index .index-accessibility-btn:hover,
 .header.header--index .index-accessibility-btn:focus-visible {
     border-color: var(--secondary-color);
-    background: rgba(47, 46, 58, 0.75);
+    background: #2f2e3a;
     outline: none;
 }
 
@@ -1955,6 +1957,7 @@ body.index-page .intro-site-bg {
     cursor: pointer;
     list-style: none;
     user-select: none;
+    background: #2f2e3a;
 }
 
 .index-language-picker summary::-webkit-details-marker {
