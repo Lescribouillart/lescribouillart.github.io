@@ -5413,12 +5413,13 @@ body.index-page .index-construction-main {
 }
 
 .article-card-newspaper .carousel-newspaper-lead {
-    grid-template-rows: 150px auto;
+    grid-template-rows: auto auto;
     align-content: start;
 }
 
 .article-card-newspaper .carousel-image-wrapper {
     height: 150px;
+    align-self: start;
 }
 
 .article-card-newspaper .carousel-image {
@@ -5433,7 +5434,7 @@ body.index-page .index-construction-main {
 .article-card-newspaper .carousel-content {
     display: flex;
     flex-direction: column;
-    height: 150px;
+    height: auto;
     min-width: 0;
     padding: 0;
     gap: 0.4rem;
@@ -5462,13 +5463,13 @@ body.index-page .index-construction-main {
 }
 
 .article-card-newspaper .carousel-content .carousel-excerpt {
-    margin-top: auto;
+    margin-top: 0;
 }
 
 .article-card-newspaper .carousel-excerpt-continuation {
     grid-column: 1 / -1;
-    -webkit-line-clamp: 5;
-    line-clamp: 5;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
 }
 
 .article-card-newspaper .carousel-link {
