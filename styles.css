@@ -5363,7 +5363,8 @@ body.index-page .index-construction-main {
     padding: 0.7rem;
     color: #25232a;
     border: 0;
-    border-radius: 0;
+    border-radius: 8px;
+    overflow: hidden;
     background:
         linear-gradient(90deg, rgba(78, 62, 36, 0.05), transparent 9%, transparent 91%, rgba(78, 62, 36, 0.08)),
         #eee8d9;
