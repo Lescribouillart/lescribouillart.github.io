@@ -5414,12 +5414,16 @@ body.index-page .index-construction-main {
 
 .article-card-newspaper .carousel-newspaper-lead {
     grid-template-rows: auto auto;
+    align-items: stretch;
     align-content: start;
 }
 
 .article-card-newspaper .carousel-image-wrapper {
-    height: 150px;
-    align-self: start;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    align-self: stretch;
+    contain: size;
 }
 
 .article-card-newspaper .carousel-image {
