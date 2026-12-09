@@ -5396,8 +5396,8 @@ body.index-page .index-construction-main {
     height: 36px;
     object-fit: contain;
     transform: translateY(-50%);
-    filter: grayscale(1) contrast(0.9);
-    opacity: 0.72;
+    filter: grayscale(1) contrast(1.55) brightness(0.72);
+    opacity: 0.96;
     mix-blend-mode: multiply;
 }
 

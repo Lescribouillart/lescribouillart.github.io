@@ -111,7 +111,7 @@ function renderCarousel() {
                     ${article.image ? `
                         <figure class="carousel-image-wrapper">
                             <img src="${articleImage}" alt="" class="carousel-image">
-                            <figcaption>À lire dans cette édition</figcaption>
+                            <figcaption>Des membres du FUN le 13 juin 1935</figcaption>
                         </figure>
                     ` : `
                         <div class="carousel-newspaper-placeholder" aria-hidden="true">

@@ -45,7 +45,7 @@ function displayArticles(articles) {
                     <div class="carousel-newspaper-lead">
                         <figure class="carousel-image-wrapper">
                             <img src="../${article.image}" alt="${article.title}" class="carousel-image">
-                            <figcaption>À lire dans cette édition</figcaption>
+                            <figcaption>Des membres du FUN le 13 juin 1935</figcaption>
                         </figure>
                         <div class="carousel-content">
                             <h3 class="carousel-title-article">${article.title}</h3>
