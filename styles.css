@@ -5378,6 +5378,29 @@ body.index-page .index-construction-main {
     box-shadow: inset 0 0 28px rgba(80, 63, 32, 0.1);
 }
 
+.article-card-newspaper .carousel-newspaper-masthead {
+    position: relative;
+}
+
+.article-card-newspaper .carousel-newspaper-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.article-card-newspaper .article-newspaper-logo {
+    position: absolute;
+    top: 50%;
+    right: 0.35rem;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    transform: translateY(-50%);
+    filter: grayscale(1) contrast(0.9);
+    opacity: 0.72;
+    mix-blend-mode: multiply;
+}
+
 .article-card-newspaper .carousel-newspaper-meta .carousel-category {
     margin: 0;
     padding: 0;

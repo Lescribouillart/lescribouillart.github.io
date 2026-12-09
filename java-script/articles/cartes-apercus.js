@@ -32,8 +32,11 @@ function displayArticles(articles) {
             return `
                 <a href="affichage-article.html?id=${article.id}" class="article-card article-card-newspaper">
                     <div class="carousel-newspaper-masthead">
-                        <span class="carousel-newspaper-title">Le Scribouill'art</span>
-                        <span class="carousel-newspaper-edition">Édition n° ${articleNumber}</span>
+                        <div class="carousel-newspaper-brand">
+                            <span class="carousel-newspaper-title">Le Scribouill'art</span>
+                            <span class="carousel-newspaper-edition">Édition n° ${articleNumber}</span>
+                        </div>
+                        <img src="../images/identite/scribouillart.webp" alt="" class="article-newspaper-logo">
                     </div>
                     <div class="carousel-newspaper-meta">
                         <span class="carousel-category">${article.category}</span>
