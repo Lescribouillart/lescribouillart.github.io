@@ -21,7 +21,44 @@ function displayArticles(articles) {
         return;
     }
     
-    container.innerHTML = articles.map(article => `
+    container.innerHTML = articles.map((article, index) => {
+        if (index === 0 && article.image) {
+            const sentences = (article.excerpt || '').match(/[^.!?]+[.!?]+(?:["»])?|[^.!?]+$/g) || [];
+            const splitIndex = Math.min(3, Math.max(1, sentences.length - 1));
+            const introduction = sentences.slice(0, splitIndex).join('').trim();
+            const continuation = sentences.slice(splitIndex).join('').trim();
+            const articleNumber = String(article.id).padStart(2, '0');
+
+            return `
+                <a href="affichage-article.html?id=${article.id}" class="article-card article-card-newspaper">
+                    <div class="carousel-newspaper-masthead">
+                        <span class="carousel-newspaper-title">Le Scribouill'art</span>
+                        <span class="carousel-newspaper-edition">Édition n° ${articleNumber}</span>
+                    </div>
+                    <div class="carousel-newspaper-meta">
+                        <span class="carousel-category">${article.category}</span>
+                        <span class="carousel-date">${article.date || 'Prochaine parution'}</span>
+                    </div>
+                    <div class="carousel-newspaper-lead">
+                        <figure class="carousel-image-wrapper">
+                            <img src="../${article.image}" alt="${article.title}" class="carousel-image">
+                            <figcaption>À lire dans cette édition</figcaption>
+                        </figure>
+                        <div class="carousel-content">
+                            <h3 class="carousel-title-article">${article.title}</h3>
+                            <p class="carousel-excerpt">${introduction}</p>
+                        </div>
+                        ${continuation ? `<p class="carousel-excerpt carousel-excerpt-continuation">${continuation}</p>` : ''}
+                    </div>
+                    <div class="carousel-newspaper-footer">
+                        <span class="carousel-newspaper-author">Par ${article.author || 'La rédaction'}</span>
+                        <span class="carousel-link">Lire l'article</span>
+                    </div>
+                </a>
+            `;
+        }
+
+        return `
         <a href="affichage-article.html?id=${article.id}" class="article-card">
             ${article.image ? `
             <div class="article-image-wrapper">
@@ -36,7 +73,8 @@ function displayArticles(articles) {
                 <span class="article-link">Lire l'article</span>
             </div>
         </a>
-    `).join('');
+        `;
+    }).join('');
 }
 
 // Charger les articles au chargement de la page
