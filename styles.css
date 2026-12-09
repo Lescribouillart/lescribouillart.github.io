@@ -3917,6 +3917,7 @@ h2.titrelegal2 {
     margin-top: 0.18rem;
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 0.58rem;
+    font-variant-numeric: lining-nums;
     text-transform: uppercase;
     letter-spacing: 0.12em;
 }
