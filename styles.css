@@ -3952,6 +3952,8 @@ h2.titrelegal2 {
     display: grid;
     grid-template-columns: 46% minmax(0, 1fr);
     gap: 0.65rem;
+    align-items: start;
+    align-content: start;
     flex: 1;
     padding-top: 0.65rem;
 }
@@ -3959,6 +3961,7 @@ h2.titrelegal2 {
 .carousel-newspaper-lead .carousel-image-wrapper {
     display: grid;
     grid-template-rows: minmax(0, 1fr) auto;
+    width: auto;
     margin: 0;
     border: 1px solid rgba(47, 46, 58, 0.28);
 }
@@ -3973,7 +3976,9 @@ h2.titrelegal2 {
 }
 
 .carousel-newspaper-placeholder {
+    width: auto;
     min-height: 150px;
+    margin: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -4009,9 +4014,9 @@ h2.titrelegal2 {
 }
 
 .left-body-carousel .carousel-content {
+    display: block;
     min-width: 0;
     padding: 0;
-    gap: 0.4rem;
 }
 
 .left-body-carousel .carousel-title-article {
@@ -4033,6 +4038,11 @@ h2.titrelegal2 {
     font-size: 0.68rem;
     line-height: 1.35;
     text-align: justify;
+}
+
+.left-body-carousel .carousel-excerpt-continuation {
+    grid-column: 1 / -1;
+    margin-top: 0;
 }
 
 .left-body-carousel .carousel-link {
