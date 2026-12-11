@@ -2763,11 +2763,25 @@ html.book-ready .book-main {
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+.book-page:not(.book-embedded) {
+    display: flex;
+    min-height: 100dvh;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(20, 28, 39, 0.42), rgba(20, 28, 39, 0.42)),
+        url("./images/arriere-plans/murdebriquebleu.webp") center / cover fixed;
+}
+
 .book-main {
     max-width: 900px;
     margin: 0 auto;
     padding: 0;
     text-align: center;
+}
+
+.book-page:not(.book-embedded) .book-main {
+    width: 100%;
 }
 
 .book-main h1 {
