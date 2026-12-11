@@ -2,37 +2,46 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Le Scribouill'art</title>
-    <link>https://drelall.github.io/</link>
-    <description>Le journal fictif aux articles bien réels - Articles romancés inspirés de l'univers Saga</description>
+    <link>https://lescribouillart.github.io/</link>
+    <description>Les nouvelles publications, nouveautés et lectures de la bibliothèque du Scribouill'art.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 11 Feb 2026 00:00:00 GMT</lastBuildDate>
-    <atom:link href="https://drelall.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://lescribouillart.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-      <title>L'art de la simplicité dans l'écriture</title>
-      <link>https://drelall.github.io/html/affichage-article.html?id=1</link>
-      <description>Découvrez comment le minimalisme peut transformer votre façon d'écrire et de communiquer vos idées avec clarté et impact.</description>
-      <category>Minimalisme</category>
-      <pubDate>Tue, 14 Jan 2025 00:00:00 GMT</pubDate>
-      <guid>https://drelall.github.io/html/affichage-article.html?id=1</guid>
+      <title>Création de la section « Newsletter »</title>
+      <link>https://lescribouillart.github.io/html/lesnouveaute.html#newsletter</link>
+      <description>La nouvelle section Newsletter rejoint la page de présentation. Le flux RSS permet de consulter les dernières publications, nouveautés et lectures de la bibliothèque.</description>
+      <category>Nouveautés</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://lescribouillart.github.io/html/lesnouveaute.html#newsletter</guid>
     </item>
     
     <item>
-      <title>Écrire moins pour dire plus</title>
-      <link>https://drelall.github.io/html/affichage-article.html?id=2</link>
-      <description>La puissance de la concision : comment chaque mot compte quand on adopte une approche minimaliste de l'écriture.</description>
-      <category>Productivité</category>
-      <pubDate>Fri, 10 Jan 2025 00:00:00 GMT</pubDate>
-      <guid>https://drelall.github.io/html/affichage-article.html?id=2</guid>
+      <title>Création de l'onglet « Bibliothèque »</title>
+      <link>https://lescribouillart.github.io/html/lesnouveaute.html#bibliotheque</link>
+      <description>Le nouvel onglet Bibliothèque rejoint le menu « Le feuillet » et donne accès au premier livre : Les sentiers de la lune éternelle.</description>
+      <category>Nouveautés</category>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://lescribouillart.github.io/html/lesnouveaute.html#bibliotheque</guid>
     </item>
     
     <item>
-      <title>Le pouvoir du silence en écriture</title>
-      <link>https://drelall.github.io/html/affichage-article.html?id=3</link>
-      <description>Parfois, ce que vous ne dites pas est aussi important que ce que vous écrivez. Découvrez l'art des espaces blancs.</description>
-      <category>Réflexion</category>
-      <pubDate>Sun, 05 Jan 2025 00:00:00 GMT</pubDate>
-      <guid>https://drelall.github.io/html/affichage-article.html?id=3</guid>
+      <title>Les sentiers de la lune éternelle</title>
+      <link>https://lescribouillart.github.io/html2/luneeternelle.html</link>
+      <description>Découvrez le premier livre disponible dans la bibliothèque du Scribouill'art.</description>
+      <category>Bibliothèque</category>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://lescribouillart.github.io/html2/luneeternelle.html</guid>
+    </item>
+
+    <item>
+      <title>Le barrage d'Écluselac refait surface</title>
+      <link>https://lescribouillart.github.io/html/affichage-article.html?id=1</link>
+      <description>Le barrage d'Écluselac céda le 10 janvier 2001. Le centre de recherche CERF, son histoire et ses fondations refont surface dans ce reportage.</description>
+      <category>Publications - Reportage</category>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://lescribouillart.github.io/html/affichage-article.html?id=1</guid>
     </item>
   </channel>
 </rss>
