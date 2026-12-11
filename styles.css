@@ -2355,6 +2355,16 @@ body > iframe.goog-te-banner-frame {
     color: #f0e9dd;
 }
 
+.rss-modal__content a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.rss-modal__content a:hover,
+.rss-modal__content a:focus-visible {
+    text-decoration: underline;
+}
+
 .rss-modal__label {
     display: block;
     margin-top: 0.8rem;
