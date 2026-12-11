@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Le Scribouill'art</title>
     <link>https://lescribouillart.github.io/</link>
@@ -11,37 +11,71 @@
     <item>
       <title>Création de la section « Newsletter »</title>
       <link>https://lescribouillart.github.io/html/lesnouveaute.html#newsletter</link>
-      <description>La nouvelle section Newsletter rejoint la page de présentation. Le flux RSS permet de consulter les dernières publications, nouveautés et lectures de la bibliothèque.</description>
+      <description><![CDATA[<p>La nouvelle section Newsletter rejoint la page de présentation. Le flux RSS permet de consulter les dernières publications, nouveautés et lectures de la bibliothèque.</p><p><a href="https://lescribouillart.github.io/html/lesnouveaute.html#newsletter">Voir la nouveauté</a></p>]]></description>
       <category>Nouveautés</category>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://lescribouillart.github.io/html/lesnouveaute.html#newsletter</guid>
+      <content:encoded><![CDATA[
+        <p>La nouvelle section <strong>Newsletter</strong> rejoint la page de présentation.</p>
+        <p>Elle est consultable grâce au <strong>flux RSS</strong>, une alternative permettant de suivre les nouvelles publications sans dépendre uniquement d'une boîte mail.</p>
+        <p><a href="https://lescribouillart.github.io/html/lesnouveaute.html#newsletter">Voir la nouveauté sur le site</a></p>
+      ]]></content:encoded>
     </item>
     
     <item>
       <title>Création de l'onglet « Bibliothèque »</title>
       <link>https://lescribouillart.github.io/html/lesnouveaute.html#bibliotheque</link>
-      <description>Le nouvel onglet Bibliothèque rejoint le menu « Le feuillet » et donne accès au premier livre : Les sentiers de la lune éternelle.</description>
+      <description><![CDATA[<p>Le nouvel onglet Bibliothèque rejoint le menu « Le feuillet » et donne accès au premier livre : Les sentiers de la lune éternelle.</p><p><a href="https://lescribouillart.github.io/html2/luneeternelle.html">Lire Les sentiers de la lune éternelle</a></p>]]></description>
       <category>Nouveautés</category>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://lescribouillart.github.io/html/lesnouveaute.html#bibliotheque</guid>
+      <content:encoded><![CDATA[
+        <p>Le nouvel onglet <strong>Bibliothèque</strong> rejoint le menu « Le feuillet ».</p>
+        <p>Dans l'espace de la bibliothèque, vous trouverez son premier livre : <strong>Les sentiers de la lune éternelle</strong>.</p>
+        <p><a href="https://lescribouillart.github.io/html2/luneeternelle.html">Lire Les sentiers de la lune éternelle</a></p>
+      ]]></content:encoded>
     </item>
     
     <item>
       <title>Les sentiers de la lune éternelle</title>
       <link>https://lescribouillart.github.io/html2/luneeternelle.html</link>
-      <description>Découvrez le premier livre disponible dans la bibliothèque du Scribouill'art.</description>
+      <description><![CDATA[<p>Découvrez le premier livre disponible dans la bibliothèque du Scribouill'art.</p><p><a href="https://lescribouillart.github.io/html2/luneeternelle.html">Ouvrir Les sentiers de la lune éternelle</a></p>]]></description>
       <category>Bibliothèque</category>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://lescribouillart.github.io/html2/luneeternelle.html</guid>
+      <content:encoded><![CDATA[
+        <p><strong>Les sentiers de la lune éternelle</strong> est le premier livre disponible dans la bibliothèque du Scribouill'art.</p>
+        <p><a href="https://lescribouillart.github.io/html2/luneeternelle.html">Lire le livre dans la bibliothèque</a></p>
+      ]]></content:encoded>
     </item>
 
     <item>
       <title>Le barrage d'Écluselac refait surface</title>
       <link>https://lescribouillart.github.io/html/affichage-article.html?id=1</link>
-      <description>Le barrage d'Écluselac céda le 10 janvier 2001. Le centre de recherche CERF, son histoire et ses fondations refont surface dans ce reportage.</description>
+      <description><![CDATA[<p>Le barrage d'Écluselac céda le 10 janvier 2001. Le centre de recherche CERF, son histoire et ses fondations refont surface dans ce reportage.</p><p><a href="https://lescribouillart.github.io/html/affichage-article.html?id=1">Lire l'article complet sur le site</a></p>]]></description>
       <category>Publications - Reportage</category>
       <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://lescribouillart.github.io/html/affichage-article.html?id=1</guid>
+      <content:encoded><![CDATA[
+        <p>Le barrage d'Écluselac céda le 10 janvier 2001. Après avoir été prise pour responsable, Lice Ohara déclara : <em>« Le CERF n'est pas à l'origine des multiples défaillances qui ont conduit à la rupture de l'intégrité du barrage. Soyez sûr que toute la lumière sera faite sur ce tragique accident »</em>. Néanmoins, le centre d'études des réserves et forêts dont elle était la présidente cessa ses activités après sa démission. Les turbines du géant s'étaient éteintes après des décennies de raccordement, une alimentation électrique qui répondait largement au fonctionnement des infrastructures du laboratoire et au besoin de la ville.</p>
+        <p>Imaginé par l'architecte Pierre Debrask, le Serre-Étoile a été conçu pour une durée de vie équivalente à un siècle. Sous condition de veiller à une maintenance régulière afin d'entretenir sa production d'énergie.</p>
+        <p>Néanmoins, il est important de se pencher sur l'histoire des fondateurs du CERF. Un centre de recherche financé par la ville d'Écluselac avec le soutien de la célèbre compagnie des eaux, Robino. Le jour du drame, le laboratoire fêta ses 75 ans. Il inaugura l'aménagement d'une nouvelle aile consacrée à l'histoire des forêts. En particulier, celle qui avait encore la chance d'être épargnée par l'activité de l'homme.</p>
+        <figure>
+          <img src="https://lescribouillart.github.io/images/articles/ecluselac/lefun.webp" alt="Réserve naturelle aménagée par le FUN">
+          <figcaption>Des membres du FUN le 13 juin 1935</figcaption>
+        </figure>
+        <p>En 1935, une communauté de chercheurs permit l'aménagement de nombreuses réserves sur des kilomètres autour du barrage. <em>« Réintroduire et préserver »</em> se trouvait être leur slogan. Car à l'époque, la constitution de cette équipe de scientifiques fut sélectionnée par les membres activistes qui se faisaient appeler le FUN (le Front uni pour la nature). Leur mission principale était la restauration de l'écosystème dans les forêts d'Écluselac. Cette démarche n'avait probablement rien d'officiel, car l'essentiel de ses membres aménagèrent des zones illégales servant de refuges pour la faune et la flore.</p>
+        <p>Une démarche associative qui était perçue comme marginale, en faisant partie des nombreux projets mis en avant par le Front uni pour la nature. Le but ultime de ses partisans était de reconstituer une forêt primaire dans un secteur où l'exploitation forestière avait fait son œuvre. Bien sûr, la difficulté était d'introduire de nouvelles espèces végétales dites <em>« anciennes »</em> à l'intérieur des réserves. Des espèces qu'aucun homme n'avait aperçues depuis de nombreux siècles de déforestation. Des plantes rares retrouvées dans les vallées isolées de la région, certains parlaient même de graines fossiles germées extraites dans ces sols comme des gemmes d'une rareté exceptionnelle. Certains de ces faits furent confirmés par le professeur Brizuela, un chercheur indépendant qui étudia l'évolution de ce secteur forestier pour le compte de la revue <em>« Epopée »</em>.</p>
+        <p>Lors de cette catastrophe majeure, des experts mandatés par les compagnies d'assurances examinèrent la structure restante du barrage. Ils commencèrent par l'analyse rigoureuse des matériaux qui constituaient le corps de l'édifice. Officiellement, aucune anomalie ne permit d'identifier la cause exacte de cet incident. Ces derniers temps, le lac avait atteint sa capacité maximale à cause des fortes précipitations des deux derniers mois. Les conclusions de chaque rapport penchèrent dans ce sens-là, ciblant une surcharge exercée sur des parois en béton déjà très vétustes. Des travaux conséquents qui ont été maintes fois reportés par le vote du conseil municipal de la ville.</p>
+        <figure>
+          <img src="https://lescribouillart.github.io/images/articles/ecluselac/salledesmachines.webp" alt="Salle des machines du barrage">
+          <figcaption>La salle des machines du barrage d'Écluselac.</figcaption>
+        </figure>
+        <p>Cependant, la présence d'indices chimiques comme les acides de type phénols et flavonoïdes<sup>*</sup> dans ses soubassements, laissa en suspens certains questionnements liés au rapport final. Des zones où le béton aurait pris une coloration jaune, parfois brun clair, rappelant les signes typiques laissés par des plantes invasives. Les mêmes que l'on peut retrouver sur des constructions laissées à l'abandon. Or, le suivi de maintenance ne faisait pas mention de cette avarie.</p>
+        <p><sup>*</sup> enzymes capables de dissoudre la roche ou le béton</p>
+        <p>Après l'acquisition de ces nouvelles informations, l'impact sur la décision finale fut quasiment nul. Car elle fut jugée non pertinente. Pour le moment, la destruction du Serre-Étoile reste une énigme. Un dossier se refermant sur une véritable tragédie qui décima une bonne partie des habitations aux alentours.</p>
+        <p><a href="https://lescribouillart.github.io/html/affichage-article.html?id=1">Voir l'article sur le site</a></p>
+      ]]></content:encoded>
     </item>
   </channel>
 </rss>
