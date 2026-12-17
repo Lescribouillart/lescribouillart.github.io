@@ -4064,6 +4064,10 @@ h2.titrelegal2 {
     font-size: 0.68rem;
     line-height: 1.35;
     text-align: justify;
+    text-align-last: left;
+    hyphens: auto;
+    overflow-wrap: break-word;
+    word-spacing: normal;
 }
 
 .left-body-carousel .carousel-content .carousel-excerpt {
