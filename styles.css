@@ -5454,6 +5454,10 @@ body.index-page .index-construction-main {
     align-content: start;
 }
 
+.article-card-newspaper .carousel-newspaper-lead--without-image {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 .article-card-newspaper .carousel-image-wrapper {
     height: auto;
     min-height: 0;
@@ -5655,8 +5659,8 @@ body.index-page .index-construction-main {
     z-index: 1;
     width: 100%;
     max-height: 423px;
-    object-fit: cover;
-    object-position: bottom;
+    object-fit: contain;
+    object-position: var(--article-hero-position, center);
     border-radius: 0;
 }
 

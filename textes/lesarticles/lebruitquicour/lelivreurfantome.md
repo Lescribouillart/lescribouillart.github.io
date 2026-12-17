@@ -1,0 +1,17 @@
+Ces deux dernières semaines, les habitants d’Écluselac se plaignaient d'étranges phénomènes survenant sur le palier de leur porte. Ces nombreux témoignages firent rapidement le tour de la ville, avec pour points communs, des boîtes déposées à l'entrée de leurs domiciles. D'après des clichés que nos lecteurs avertis nous ont aimablement fait parvenir, ces cartons
+portaient le flocage de la pizzeria *Un Momento*. La célèbre institution du quartier de San-Torga, un restaurant de livraison à domicile qui ferma ses portes dans les années 90.
+Les anciens habitués se rappelleront peut-être de certaines pizzas phare, comme la *Tahitiana* : avec ses incroyables morceaux d'ananas braisés. Ou encore pour ceux qui étaient les plus ancrés dans la sainte tradition du four à bois, il y avait la *Donnaplaya* : un concentré de produits made in italie sur une épaisse pâte de 5 cm. On y retrouvait des ingrédients comme de l'anchois, des câpres, et de la mozzarela.
+Ce fut une grande déception lors de la fermeture pour tous les san-torins. Cependant, personne ne s'attendait à entendre parler d'elle d'une manière si inattendu et en perturbant par la même occasion la routine des habitants du centre-ville.
+
+
+<div class="article-para-with-image">
+  <figure class="article-figure-img article-figure-fun">
+    <img src="../images/articles/ecluselac/pilepizzas.webp" alt="Quelques embellages déposés sur la pelouse d'une résidence">
+    <figcaption>Quelques emballages déposés sur la pelouse d'une résidence</figcaption>
+  </figure>
+  <p> Les cartons de pizzas comme objet du crime furent soigneusement déposés. Même si les personnes visées n'avaient rien commandé, il aurait été normal de trouver quelque chose à manger à l'intérieur. Toutefois, ce ne fut pas du tout le cas, les boîtes laissés à l'abandon étaient entièrement vides. Une habitante pour le moins excédée, à bien voulu nous livrer cet unique témoignage.<br><span style="font-size: 14px; font-style: italic; color: #7ba3d8; ">"Trois nuits de suite ! À trois heures du matin ! J'ai été la première réveillée après avoir entendu que l'on toquait énergiquement à la porte d'entrée. Impossible de savoir qui c'était ? Car, il n'y avait plus personne quand je suis arrivé. À la place, j'ai trouvé trente boîtes de pizzas entreposées sur le palier. Je ne sais pas si vous vous rendez compte ? L'entrée de mon domicile n'est pas une poubelle..."</span></p>
+</div>
+
+Les premières victimes de cette mauvaise plaisanterie ont accumulé pas loin d'une centaine de cartons vides sans jamais trouver un seul indice concernant l'expéditeur. Quelques jours plus tard, de nouveaux évènements eurent lieu à plusieurs endroits de la ville. Le livreur fantôme, comme le surnomme ses victimes, c'était débrouillé pour rendre inutilisables plusieurs cabines téléphoniques en les remplissant de cartons de pizza *Un Momento* . Si vous ne voyez pas à quoi ressemble le logo de cette pizzeria, il représente un succube enfournant une pizza avec une fourche. Dans les lots qui ont été délogés par les services municipaux, il n'y avait cette fois-ci qu'un unique carton qui contenait le fameux logo suivi d'un numéro de téléphone.
+
+Certaines rumeurs évoqueraient une stratégie marketing avant la prochaine réouverture de l'établissement. D'autres affirmeraient avoir entre apperçus de la lumière dans les anciens locaux de la pizzeria. Un bruit qui cour selon lequel elle aurait été rachetée par un mystérieux propriétaire. 

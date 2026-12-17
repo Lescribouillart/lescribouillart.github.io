@@ -9,6 +9,19 @@
     <atom:link href="https://lescribouillart.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>Le livreur fantôme</title>
+      <link>https://lescribouillart.github.io/html/affichage-article.html?id=2</link>
+      <description><![CDATA[<p>Ces deux dernières semaines, les habitants d’Écluselac se plaignaient de mystérieuses livraisons de pizza. De nombreux témoignages firent le tour de la ville, avec pour point commun des boîtes déposées à l’entrée de leurs domiciles.</p><p><a href="https://lescribouillart.github.io/html/affichage-article.html?id=2">Lire l’article complet sur le site</a></p>]]></description>
+      <category>Publications - Le bruit qui cour</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://lescribouillart.github.io/html/affichage-article.html?id=2</guid>
+      <content:encoded><![CDATA[
+        <p>Ces deux dernières semaines, les habitants d’Écluselac se plaignaient de mystérieuses livraisons de pizza. De nombreux témoignages firent le tour de la ville, avec pour point commun des boîtes déposées à l’entrée de leurs domiciles.</p>
+        <p><a href="https://lescribouillart.github.io/html/affichage-article.html?id=2">Lire la suite de l’article sur le site</a></p>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>Création de la section « Newsletter »</title>
       <link>https://lescribouillart.github.io/html/lesnouveaute.html#newsletter</link>
       <description><![CDATA[<p>La nouvelle section Newsletter rejoint la page de présentation. Le flux RSS permet de consulter les dernières publications, nouveautés et lectures de la bibliothèque.</p><p><a href="https://lescribouillart.github.io/html/lesnouveaute.html#newsletter">Voir la nouveauté</a></p>]]></description>

@@ -192,9 +192,10 @@ function displayArticle(article, articleContent) {
         </div>`;
     const heroImage = article.heroImage || article.image;
     const heroImageCaption = article.heroImageCaption || article.imageCaption;
+    const heroImagePosition = article.heroImagePosition || 'center';
     const imageHTML = heroImage
-        ? `<figure class="article-hero-wrapper">
-            <div class="article-hero-bg" style="background-image: url('../${heroImage}')"></div>
+        ? `<figure class="article-hero-wrapper" style="--article-hero-position: ${heroImagePosition}">
+            <div class="article-hero-bg" style="background-image: url('../${heroImage}'); background-position: ${heroImagePosition}"></div>
             <img src="../${heroImage}" alt="Illustration : ${article.title}" class="article-hero-image">
             ${heroImageCaption ? `<figcaption>${heroImageCaption}</figcaption>` : ''}
            </figure>`

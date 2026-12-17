@@ -11,5 +11,20 @@
     "excerpt": "Le barrage d'Écluselac céda le 10 janvier 2001. Après avoir été prise pour responsable, Lice Ohara déclara : « Le CERF n'est pas à l'origine des multiples défaillances qui ont conduit à la rupture de l'intégrité du barrage. Soyez sûr que toute la lumière sera faite sur ce tragique accident ». Néanmoins, le centre d'études des réserves et forêts dont elle était la présidente cessa ses activités après sa démission. Les turbines du géant s'étaient éteintes après des décennies de raccordement, une alimentation électrique qui répondait largement au fonctionnement des infrastructures du laboratoire et au besoin de la ville. Imaginé par l'architecte Pierre Debrask, le Serre-Étoile a été conçu pour une durée de vie équivalente à un siècle. Sous condition de veiller à une maintenance régulière afin d'entretenir sa production d'énergie. Néanmoins, il est important de se pencher sur l'histoire des fondateurs du CERF. Un centre de recherche financé par la ville d'Écluselac avec le soutien de la célèbre compagnie des eaux, Robino.",
     "carouselExcerpt": "Le barrage d'Écluselac céda le 10 janvier 2001. Après avoir été prise pour responsable, Lice Ohara déclara : « Le CERF n'est pas à l'origine des multiples défaillances qui ont conduit à la rupture de l'intégrité du barrage. Soyez sûr que toute la lumière sera faite sur ce tragique accident ». Néanmoins, le centre d'études des réserves et forêts dont elle était la présidente cessa ses activités après sa démission.",
     "markdownFile": "textes/lesarticles/reportage/barrage-ecluselac.md"
+  },
+  {
+    "id": 2,
+    "title": "Le livreur fantôme",
+    "author": "Drelall",
+    "category": "Le bruit qui cour",
+    "date": "InRP : 13 juin 2001 / HRP : 11 décembre 2026",
+    "image": "images/articles/ecluselac/pilepizzas.webp",
+    "imageCaption": "Quelques emballages déposés sur la pelouse d'une résidence",
+    "heroImage": "images/articles/ecluselac/livreurdepizza.webp",
+    "heroImageCaption": "Le quartier de San-Torga en 1991",
+    "heroImagePosition": "center top",
+    "excerpt": "Ces deux dernières semaines, les habitants d’Écluselac se plaignaient de mystérieuses livraisons de pizza. De nombreux témoignages firent le tour de la ville, avec pour point commun des boîtes déposées à l’entrée de leurs domiciles. D’après les clichés que nos lecteurs nous ont aimablement fait parvenir, ces cartons portaient le flocage de la pizzeria Un Momento, célèbre institution du quartier de San-Torga qui avait fermé ses portes dans les années 90. Les cartons étaient soigneusement déposés, mais ils étaient tous entièrement vides, même si les personnes visées n’avaient rien commandé. Une habitante, excédée, raconte avoir été réveillée par des coups répétés à sa porte, avant de découvrir trente boîtes de pizza entreposées sur son palier. Les premières victimes ont accumulé près d’une centaine de cartons sans trouver le moindre indice concernant l’expéditeur. Quelques jours plus tard, plusieurs cabines téléphoniques de la ville furent rendues inutilisables après avoir été remplies des mêmes cartons. Sur l’un d’eux figurait le logo de la pizzeria, suivi d’un numéro de téléphone. Certains parlent d’une opération marketing, tandis que d’autres affirment avoir aperçu de la lumière dans les anciens locaux d’Un Momento.",
+    "carouselExcerpt": "Ces deux dernières semaines, les habitants d’Écluselac se plaignaient de mystérieuses livraisons de pizza.",
+    "markdownFile": "textes/lesarticles/lebruitquicour/lelivreurfantome.md"
   }
 ]
