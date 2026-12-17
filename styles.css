@@ -3946,20 +3946,26 @@ h2.titrelegal2 {
 .left-body-carousel .carousel-newspaper-meta .carousel-category {
     margin: 0;
     padding: 0;
+    flex: 0 0 auto;
     color: #2f2e3a;
     background: none;
     border-radius: 0;
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: 0.58rem;
+    font-size: 0.52rem;
+    line-height: 1.1;
+    white-space: nowrap;
 }
 
 .left-body-carousel .carousel-newspaper-meta .carousel-date {
+    min-width: 0;
     max-width: none;
+    flex: 0 1 auto;
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: 0.58rem;
+    font-size: 0.5rem;
     color: #54505a;
     text-align: right;
-    letter-spacing: -0.025em;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
     white-space: nowrap;
 }
 

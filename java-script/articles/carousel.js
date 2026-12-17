@@ -94,7 +94,7 @@ function renderCarousel() {
         const articleUrl = buildArticlePageUrl(article.id);
         const articleImage = normalizeAssetPath(article.image);
         const articleNumber = String(article.id).padStart(2, '0');
-        const articleDate = article.date || 'Prochaine parution';
+        const articleDate = article.carouselDate || article.date || 'Prochaine parution';
         const articleAuthor = article.author || 'La rédaction';
         const articleExcerpt = splitCarouselExcerpt(article.carouselExcerpt || article.excerpt);
         articleCard.innerHTML = `
