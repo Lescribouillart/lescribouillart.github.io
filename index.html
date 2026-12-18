@@ -48,7 +48,21 @@
             <button class="accessibility-btn index-accessibility-btn" type="button" aria-label="Activer ou désactiver le mode dyslexie">
                 <img src="images/accessibilite/dyslexiedeux.webp" alt="" aria-hidden="true">
             </button>
+            <button
+                class="index-secondary-nav-toggle"
+                type="button"
+                aria-label="Afficher la navigation"
+                aria-controls="index-secondary-nav"
+                aria-expanded="false"
+            >
+                <span aria-hidden="true"></span>
+            </button>
             <a href="html/accueil.html" class="index-login-button" data-i18n="login">Connexion</a>
+            <nav class="index-secondary-nav" id="index-secondary-nav" aria-label="Navigation principale" hidden>
+                <button type="button" class="index-guide-tab" disabled>Le guide</button>
+                <button type="button" class="index-guide-tab" disabled>Les activités</button>
+                <button type="button" class="index-guide-tab" disabled>Des questions ?</button>
+            </nav>
         </div>
     </header>
     <div class="site-header-spacer" aria-hidden="true"></div>
@@ -126,6 +140,7 @@
     <script src="java-script/interface/home-header-scroll.js"></script>
     <script src="java-script/interface/tagline-fireflies.js"></script>
     <script src="java-script/interface/index-language.js"></script>
+    <script src="java-script/interface/index-header-nav.js"></script>
     <script src="java-script/recherche/recherche.js"></script>
     <script src="java-script/articles/carousel.js" defer></script>
 </body>
