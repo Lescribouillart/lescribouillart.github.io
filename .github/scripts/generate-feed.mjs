@@ -300,6 +300,15 @@ async function main() {
     <description>Les nouvelles publications, nouveautés et lectures de la bibliothèque du Scribouill'art.</description>
     <language>fr-FR</language>
     <lastBuildDate>${items[0].date.toUTCString()}</lastBuildDate>
+    <image>
+      <url>${siteUrl}images/identite/scribouillart1024.webp</url>
+      <title>Le Scribouill'art</title>
+      <link>${siteUrl}</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
+    <atom:icon>${siteUrl}images/identite/scribouillart1024.webp</atom:icon>
+    <atom:logo>${siteUrl}images/identite/scribouillart1024.webp</atom:logo>
     <atom:link href="${siteUrl}feed.xml" rel="self" type="application/rss+xml"/>
 
 ${items.map(feedItem).join('\n\n')}

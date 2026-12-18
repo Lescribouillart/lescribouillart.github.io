@@ -6,6 +6,15 @@
     <description>Les nouvelles publications, nouveautés et lectures de la bibliothèque du Scribouill'art.</description>
     <language>fr-FR</language>
     <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <image>
+      <url>https://lescribouillart.github.io/images/identite/scribouillart1024.webp</url>
+      <title>Le Scribouill'art</title>
+      <link>https://lescribouillart.github.io/</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
+    <atom:icon>https://lescribouillart.github.io/images/identite/scribouillart1024.webp</atom:icon>
+    <atom:logo>https://lescribouillart.github.io/images/identite/scribouillart1024.webp</atom:logo>
     <atom:link href="https://lescribouillart.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
