@@ -2520,6 +2520,14 @@ body > iframe.goog-te-banner-frame {
     margin-top: 1rem;
 }
 
+.presentation-signature-rule {
+    width: 17.5rem;
+    max-width: 45%;
+    margin: 1.25rem auto 0.75rem;
+    border: 0;
+    border-top: 1px solid currentColor;
+}
+
 .presentation::-webkit-scrollbar {
     width: 8px;
 }
