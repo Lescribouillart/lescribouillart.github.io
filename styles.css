@@ -1913,7 +1913,7 @@ body.index-page .intro-site-bg {
 .index-header-logo-link {
     position: absolute;
     top: 50%;
-    left: 1.25rem;
+    left: calc(1.25rem - 320px);
     z-index: 2;
     display: block;
     width: 48px;
@@ -1937,7 +1937,7 @@ body.index-page .intro-site-bg {
 .index-language-picker {
     position: absolute;
     top: 50%;
-    left: 5.25rem;
+    left: calc(5.25rem - 320px);
     z-index: 2;
     transform: translateY(-50%);
 }
@@ -1946,7 +1946,7 @@ body.index-page .intro-site-bg {
     display: flex;
     position: absolute;
     top: 50%;
-    left: 12rem;
+    left: calc(12rem - 320px);
     bottom: auto;
     width: 40px;
     height: 40px;
