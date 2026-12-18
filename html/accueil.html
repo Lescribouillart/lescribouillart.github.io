@@ -209,58 +209,7 @@
     <script src="../java-script/recherche/recherche.js"></script>
     <script src="../java-script/articles/carousel.js" defer></script>
     <script src="../java-script/interface/feuillet-keynav.js"></script>
-    <script>
-        (() => {
-            const trigger = document.querySelector('[data-rss-trigger]');
-            const dialog = document.getElementById('rss-modal');
-            const closeButton = dialog?.querySelector('.rss-modal__close');
-            const copyButton = dialog?.querySelector('[data-rss-copy]');
-            const feedInput = dialog?.querySelector('#rss-feed-url');
-
-            if (!trigger || !dialog) return;
-
-            const closeDialog = () => {
-                if (typeof dialog.close === 'function' && dialog.open) {
-                    dialog.close();
-                    return;
-                }
-                dialog.removeAttribute('open');
-            };
-
-            const openDialog = () => {
-                if (typeof dialog.showModal === 'function') {
-                    dialog.showModal();
-                    return;
-                }
-                dialog.setAttribute('open', 'open');
-            };
-
-            trigger.addEventListener('click', openDialog);
-            closeButton?.addEventListener('click', closeDialog);
-            dialog.addEventListener('click', (event) => {
-                if (event.target === dialog) closeDialog();
-            });
-
-            copyButton?.addEventListener('click', async () => {
-                if (!feedInput) return;
-
-                const originalLabel = copyButton.textContent;
-
-                try {
-                    await navigator.clipboard.writeText(feedInput.value);
-                    copyButton.textContent = 'Copié !';
-                } catch (error) {
-                    feedInput.focus();
-                    feedInput.select();
-                    copyButton.textContent = 'Sélectionné';
-                }
-
-                window.setTimeout(() => {
-                    copyButton.textContent = originalLabel;
-                }, 1400);
-            });
-        })();
-    </script>
+    <script src="../java-script/interface/rss-modal.js"></script>
 </body>
 </html>
 

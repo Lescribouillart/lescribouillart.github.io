@@ -1,0 +1,50 @@
+name: Générer le flux RSS
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "publication-articles.json"
+      - "textes/**"
+      - "html/lesnouveaute.html"
+      - "html2/labibliotheque.html"
+      - "html2/*.html"
+      - ".github/scripts/generate-feed.mjs"
+      - ".github/workflows/generate-feed.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-rss-feed
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Générer feed.xml
+        run: node .github/scripts/generate-feed.mjs
+
+      - name: Publier le flux mis à jour
+        run: |
+          if git diff --quiet -- feed.xml; then
+            echo "Le flux RSS est déjà à jour."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml
+          git commit -m "chore: regenerate RSS feed"
+          git push
