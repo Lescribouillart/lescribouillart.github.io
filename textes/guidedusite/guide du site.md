@@ -26,7 +26,7 @@ Retrouvez les derniers ajouts concernant le fonctionnement du site, son contenu 
 
 ### La chronologie
 
-La chronologie rassemble toutes les informations clefs permettant des se repérer dans le temps. L'univers de Saga débute dans un passé très lointain, mais sa trame principale démarre le 12 juin 2001 (InRP). Les articles peuvent aussi parler d'évènements et de personnages évoluant avant cette date. Cette partie-là est développé dans la bibliothèque du Scribouill'art.
+La chronologie rassemble toutes les informations clefs permettant des se repérer dans le temps. L'univers de Saga débute dans un passé très lointain, mais sa trame principale démarre le 9 juin 2001 (InRP). Les articles peuvent aussi parler d'évènements et de personnages évoluant avant cette date. Cette partie-là est développé dans la bibliothèque du Scribouill'art.
 
 [Ouvrir la chronologie](html/feuillet.html)
 

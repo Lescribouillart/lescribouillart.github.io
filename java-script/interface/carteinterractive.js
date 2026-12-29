@@ -297,6 +297,7 @@
 		const viewerImageNode = root.querySelector('[data-saga-viewer-image]') || document.querySelector('[data-saga-viewer-image]');
 		const viewerFallbackNode = root.querySelector('[data-saga-viewer-fallback]') || document.querySelector('[data-saga-viewer-fallback]');
 		const viewerDotNode = root.querySelector('.saga-globe-viewer-dot') || document.querySelector('.saga-globe-viewer-dot');
+		const sanTorgaHotspotNode = root.querySelector('[data-saga-san-torga-hotspot]') || document.querySelector('[data-saga-san-torga-hotspot]');
 		const viewerLoadingNode = root.querySelector('[data-saga-viewer-loading]') || document.querySelector('[data-saga-viewer-loading]');
 		const viewerLoadingBarNode = root.querySelector('[data-saga-viewer-loading-bar]') || document.querySelector('[data-saga-viewer-loading-bar]');
 		const viewerFullscreenButtonNode = root.querySelector('[data-saga-viewer-fullscreen]') || document.querySelector('[data-saga-viewer-fullscreen]');
@@ -313,9 +314,10 @@
 		// Vue du plan de la ville d'Écluselac (ouverte depuis le point rouge sur la carte de France)
 		const ecluselacView = {
 			title: 'Plan d\'Écluselac',
-			imageSrc: '../images/cartes/ecluselac/carte-ecluselac.webp',
+			imageSrc: '../images/cartes/ecluselac/carte-ecluselac-sans-contour.webp',
 			alt: 'Plan d\'Écluselac'
 		};
+		const ecluselacContourView = '../images/cartes/ecluselac/carte-ecluselac.webp';
 		let progressAnimationFrameId = 0;
 		let currentLoadingProgress = 0;
 		let viewerLoadRequestId = 0;
@@ -357,6 +359,62 @@
 		function isViewerOpen() {
 			return Boolean(viewerPanelNode && !viewerPanelNode.hidden);
 		}
+
+		function positionSanTorgaElements() {
+			if (!sanTorgaHotspotNode || !viewerImageNode) {
+				return;
+			}
+
+			const isEcluselacView = Boolean(
+				viewerPanelNode &&
+				viewerPanelNode._currentView &&
+				viewerPanelNode._currentView.imageSrc &&
+				viewerPanelNode._currentView.imageSrc.indexOf('ecluselac') !== -1
+			);
+
+			if (!isEcluselacView || viewerImageNode.hidden || !viewerImageNode.naturalWidth || !viewerImageNode.naturalHeight) {
+				sanTorgaHotspotNode.hidden = true;
+				return;
+			}
+
+			const imageRect = viewerImageNode.getBoundingClientRect();
+			const wrapRect = viewerImageNode.parentElement.getBoundingClientRect();
+			const scale = Math.min(
+				imageRect.width / viewerImageNode.naturalWidth,
+				imageRect.height / viewerImageNode.naturalHeight
+			);
+			const renderedWidth = viewerImageNode.naturalWidth * scale;
+			const renderedHeight = viewerImageNode.naturalHeight * scale;
+			const left = imageRect.left - wrapRect.left + ((imageRect.width - renderedWidth) * 0.5);
+			const top = imageRect.top - wrapRect.top + ((imageRect.height - renderedHeight) * 0.5);
+			const iconCenterSourceX = 300;
+			const iconCenterSourceY = 910;
+			const iconSize = 80 * scale;
+
+			sanTorgaHotspotNode.hidden = false;
+			sanTorgaHotspotNode.style.left = `${left + (iconCenterSourceX * scale) - (iconSize * 0.5)}px`;
+			sanTorgaHotspotNode.style.top = `${top + (iconCenterSourceY * scale) - (iconSize * 0.5)}px`;
+			sanTorgaHotspotNode.style.width = `${iconSize}px`;
+			sanTorgaHotspotNode.style.height = `${iconSize}px`;
+		}
+
+		if (sanTorgaHotspotNode) {
+			const showSanTorgaContour = () => {
+				if (!viewerImageNode || !isViewerOpen()) return;
+				viewerImageNode.src = ecluselacContourView;
+			};
+			const hideSanTorgaContour = () => {
+				if (!viewerImageNode || !isViewerOpen()) return;
+				viewerImageNode.src = ecluselacView.imageSrc;
+			};
+			sanTorgaHotspotNode.addEventListener('mouseenter', showSanTorgaContour);
+			sanTorgaHotspotNode.addEventListener('mouseleave', hideSanTorgaContour);
+			sanTorgaHotspotNode.addEventListener('focus', showSanTorgaContour);
+			sanTorgaHotspotNode.addEventListener('blur', hideSanTorgaContour);
+			sanTorgaHotspotNode.addEventListener('click', showSanTorgaContour);
+		}
+		window.addEventListener('resize', positionSanTorgaElements);
+		document.addEventListener('fullscreenchange', positionSanTorgaElements);
 
 		function updateViewerFullscreenButtonLabel() {
 			if (!viewerFullscreenButtonNode) {
@@ -408,6 +466,9 @@
 					window.removeEventListener('resize', viewerDotNode._positionHandler);
 					viewerDotNode._positionHandler = null;
 				}
+			}
+			if (sanTorgaHotspotNode) {
+				sanTorgaHotspotNode.hidden = true;
 			}
 			if (viewerPanelNode) {
 				viewerPanelNode._currentView = null;
@@ -567,6 +628,7 @@
 
 				if (loaded) {
 					viewerImageNode.hidden = false;
+					positionSanTorgaElements();
 
 					// Afficher le bouton retour uniquement pour le plan d'Ecluselac
 					try {
@@ -1173,6 +1235,20 @@
 		});
 
 		canvas.addEventListener('pointermove', (event) => {
+			if (state.pointerId === null) {
+				const markerProjection = getMarkerProjection(canvas.clientWidth, canvas.clientHeight);
+				const hitRadius = markerProjection ? Math.max(18, markerProjection.radius * 0.055) : 0;
+				const pointerX = event.clientX - canvas.getBoundingClientRect().left;
+				const pointerY = event.clientY - canvas.getBoundingClientRect().top;
+				const markerHit = markerProjection && Math.hypot(
+					pointerX - markerProjection.projectedMarker.x,
+					pointerY - markerProjection.projectedMarker.y
+				) <= hitRadius;
+
+				canvas.style.cursor = markerHit ? 'pointer' : 'grab';
+				return;
+			}
+
 			if (state.pointerId !== event.pointerId) {
 				return;
 			}
@@ -1217,7 +1293,10 @@
 
 		canvas.addEventListener('pointerup', releasePointer);
 		canvas.addEventListener('pointercancel', releasePointer);
-		canvas.addEventListener('pointerleave', releasePointer);
+		canvas.addEventListener('pointerleave', (event) => {
+			canvas.style.cursor = 'grab';
+			releasePointer(event);
+		});
 
 		canvas.addEventListener('wheel', (event) => {
 			if (isViewerOpen()) {
