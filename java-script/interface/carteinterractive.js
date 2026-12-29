@@ -314,10 +314,10 @@
 		// Vue du plan de la ville d'Écluselac (ouverte depuis le point rouge sur la carte de France)
 		const ecluselacView = {
 			title: 'Plan d\'Écluselac',
-			imageSrc: '../images/cartes/ecluselac/carte-ecluselac-sans-contour.webp',
+			imageSrc: '../images/cartes/ecluselac/quartiersan-torga/carte-ecluselac-sans-contour.webp',
 			alt: 'Plan d\'Écluselac'
 		};
-		const ecluselacContourView = '../images/cartes/ecluselac/carte-ecluselac.webp';
+		const ecluselacContourView = '../images/cartes/ecluselac/quartiersan-torga/carte-ecluselac.webp';
 		let progressAnimationFrameId = 0;
 		let currentLoadingProgress = 0;
 		let viewerLoadRequestId = 0;
