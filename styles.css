@@ -1844,7 +1844,7 @@ main {
 }
 
 body.index-page main {
-    background-image: url('./images/arriere-plans/murdebriquebleunuit.webp');
+    background-image: url('./images/arriere-plans/murdebnuitdeux.webp');
     background-repeat: repeat;
     background-position: center top;
     background-size: auto;
@@ -2271,7 +2271,7 @@ body.index-page .intro-site-bg {
     height: 22px;
 }
 
-.index-language-picker summary {
+.index-language-toggle {
     position: absolute;
     top: 50%;
     left: calc(5.25rem - 320px);
@@ -2292,11 +2292,7 @@ body.index-page .intro-site-bg {
     transform: translateY(-50%);
 }
 
-.index-language-picker summary::-webkit-details-marker {
-    display: none;
-}
-
-.index-language-picker summary svg {
+.index-language-toggle svg {
     fill: none;
     stroke: currentColor;
     stroke-width: 1.8;
@@ -2304,7 +2300,7 @@ body.index-page .intro-site-bg {
     stroke-linejoin: round;
 }
 
-.index-language-picker[open] summary {
+.header.header--index.index-language-open .index-language-toggle {
     border-color: rgba(232, 227, 213, 0.32);
     background: #2f2e3a;
     outline: none;
@@ -2319,7 +2315,7 @@ body.index-page .intro-site-bg {
     border-left: 4px solid transparent;
 }
 
-.index-language-picker[open] .index-language-chevron {
+.header.header--index.index-language-open .index-language-chevron {
     transform: rotate(180deg);
 }
 
@@ -2340,7 +2336,11 @@ body.index-page .intro-site-bg {
     transition: clip-path 0.3s ease;
 }
 
-.index-language-picker[open] .index-language-menu {
+.index-language-menu[hidden] {
+    display: none;
+}
+
+.header.header--index.index-language-open .index-language-menu {
     clip-path: inset(0);
     pointer-events: auto;
 }

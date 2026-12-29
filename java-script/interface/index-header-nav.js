@@ -40,7 +40,10 @@
 
         const languagePicker = document.querySelector('.index-language-picker');
         if (languagePicker) {
-            languagePicker.open = false;
+            const languageToggle = languagePicker.querySelector('.index-language-toggle');
+            if (languageToggle?.getAttribute('aria-expanded') === 'true') {
+                languageToggle.click();
+            }
         }
 
         toggle.setAttribute('aria-expanded', 'true');

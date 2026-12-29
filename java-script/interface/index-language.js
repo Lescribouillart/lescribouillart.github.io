@@ -4,7 +4,10 @@
     const supportedLanguages = new Set(['fr', 'en', 'es', 'de']);
     const storedLanguage = localStorage.getItem('scribouillart-language');
     const currentLanguage = supportedLanguages.has(storedLanguage) ? storedLanguage : 'fr';
+    const header = document.querySelector('.header--index');
     const picker = document.querySelector('.index-language-picker');
+    const languageToggle = document.querySelector('.index-language-toggle');
+    const languageMenu = document.getElementById('index-language-menu');
     const currentLabel = document.querySelector('[data-language-current]');
 
     function protectSiteName(root) {
@@ -133,24 +136,55 @@
             });
         });
 
-        const languageSummary = picker.querySelector('summary');
-        languageSummary?.addEventListener('click', function() {
+        function closeLanguageMenu() {
+            if (!header || !languageToggle || languageToggle.getAttribute('aria-expanded') !== 'true') {
+                return;
+            }
+
+            languageToggle.setAttribute('aria-expanded', 'false');
+            header.classList.remove('index-language-open');
+            window.setTimeout(function() {
+                if (languageToggle.getAttribute('aria-expanded') === 'false' && languageMenu) {
+                    languageMenu.hidden = true;
+                }
+            }, 300);
+        }
+
+        languageToggle?.addEventListener('click', function() {
+            if (!header || !languageMenu) {
+                return;
+            }
+
+            const isOpen = languageToggle.getAttribute('aria-expanded') === 'true';
+            if (isOpen) {
+                closeLanguageMenu();
+                return;
+            }
+
             const secondaryToggle = document.querySelector('.index-secondary-nav-toggle');
             if (secondaryToggle?.getAttribute('aria-expanded') === 'true') {
                 secondaryToggle.click();
             }
+
+            languageToggle.setAttribute('aria-expanded', 'true');
+            languageMenu.hidden = false;
+            window.requestAnimationFrame(function() {
+                window.requestAnimationFrame(function() {
+                    header.classList.add('index-language-open');
+                });
+            });
         });
 
         document.addEventListener('click', function(event) {
-            if (picker.open && !picker.contains(event.target)) {
-                picker.open = false;
+            if (!picker.contains(event.target)) {
+                closeLanguageMenu();
             }
         });
 
         document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape' && picker.open) {
-                picker.open = false;
-                picker.querySelector('summary').focus();
+            if (event.key === 'Escape' && languageToggle?.getAttribute('aria-expanded') === 'true') {
+                closeLanguageMenu();
+                languageToggle.focus();
             }
         });
     }
