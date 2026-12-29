@@ -1843,6 +1843,13 @@ main {
     padding-bottom: 48px;
 }
 
+body.index-page main {
+    background-image: url('./images/arriere-plans/murdebriquebleunuit.webp');
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: auto;
+}
+
 .main h2 {
     text-align: center;
     font-size: 1.3rem;
