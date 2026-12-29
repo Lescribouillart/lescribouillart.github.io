@@ -1984,6 +1984,209 @@ body.index-page .intro-site-bg {
     outline: none;
 }
 
+.site-guide-modal {
+    width: min(94vw, 1120px);
+    max-height: min(86vh, 700px);
+    margin: auto;
+    padding: 0.75rem;
+    overflow-y: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    border: 0;
+    border-radius: 18px;
+    background: url("images/en-tete/journalpics.webp") center / cover no-repeat;
+    color: #f7f0e0;
+    box-shadow: 0 28px 70px rgba(8, 8, 12, 0.52);
+}
+
+.site-guide-modal::-webkit-scrollbar {
+    display: none;
+}
+
+.site-guide-modal::backdrop {
+    background: rgba(12, 12, 16, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.site-guide-modal__content {
+    position: relative;
+    padding: 1.75rem;
+    border-radius: 10px;
+    background: #2f2e3a;
+}
+
+.site-guide-modal__close {
+    position: absolute;
+    top: 0.9rem;
+    right: 0.9rem;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    color: #f7f0e0;
+    background: rgba(255, 255, 255, 0.03);
+    cursor: pointer;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.site-guide-modal h2 {
+    margin: 0 3rem 0.5rem;
+    color: #f3d58d;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    text-align: center;
+}
+
+.site-guide-modal__intro {
+    margin: 0 0 1.5rem;
+    color: #e8e3d5;
+    text-align: center;
+}
+
+.site-guide-plan {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.site-guide-plan__section {
+    padding: 1rem;
+    border: 1px solid rgba(232, 227, 213, 0.16);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.site-guide-plan__section h3 {
+    margin: 0 0 0.75rem;
+    color: #f3d58d;
+    font-size: 1.05rem;
+}
+
+.site-activities-plan {
+    grid-template-columns: 1fr;
+}
+
+.site-activity-detail {
+    margin-left: 0.75rem;
+}
+
+.site-activity-detail + .site-activity-detail {
+    border-top: 1px solid rgba(232, 227, 213, 0.12);
+}
+
+.site-activity-detail summary {
+    position: relative;
+    padding: 0.55rem 1.25rem 0.55rem 0;
+    color: #f7f0e0;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+}
+
+.site-activity-detail summary::-webkit-details-marker {
+    display: none;
+}
+
+.site-activity-detail summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 0.15rem;
+    transform: translateY(-50%);
+    color: #9fc0ec;
+}
+
+.site-activity-detail[open] summary::after {
+    content: "−";
+}
+
+.site-activity-detail p {
+    padding: 0 0 0.7rem;
+    margin: 0;
+    color: rgba(247, 240, 224, 0.82);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.site-guide-entry {
+    padding: 0;
+}
+
+.site-guide-entry + .site-guide-entry {
+    border-top: 1px solid rgba(232, 227, 213, 0.12);
+}
+
+.site-guide-entry summary {
+    display: block;
+    position: relative;
+    padding: 0.55rem 1.25rem 0.55rem 0;
+    color: #f7f0e0;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+}
+
+.site-guide-entry summary::-webkit-details-marker {
+    display: none;
+}
+
+.site-guide-entry summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 0.15rem;
+    transform: translateY(-50%);
+    color: #9fc0ec;
+    font-size: 1.1rem;
+}
+
+.site-guide-entry[open] summary::after {
+    content: "−";
+}
+
+.site-guide-entry__description {
+    padding: 0 0 0.75rem;
+}
+
+.site-guide-entry__description p {
+    margin: 0 0 0.65rem;
+    color: rgba(247, 240, 224, 0.82);
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.site-guide-entry__description a {
+    color: #9fc0ec;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.site-guide-entry summary:hover,
+.site-guide-entry summary:focus-visible,
+.site-guide-entry__description a:hover,
+.site-guide-entry__description a:focus-visible,
+.site-guide-modal__close:hover,
+.site-guide-modal__close:focus-visible {
+    color: #9fc0ec;
+    outline: none;
+}
+
+@media (max-width: 620px) {
+    .site-guide-modal__content {
+        padding: 1.5rem 1rem;
+    }
+
+    .site-guide-plan {
+        grid-template-columns: 1fr;
+    }
+
+}
+
 .index-login-button {
     position: absolute;
     top: 50%;
@@ -4110,12 +4313,28 @@ h2.titrelegal2 {
     padding-top: 0.65rem;
 }
 
+.left-body-carousel .carousel-newspaper-lead {
+    display: block;
+}
+
+.carousel-newspaper-lead::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
 .carousel-newspaper-lead .carousel-image-wrapper {
     display: grid;
     grid-template-rows: minmax(0, 1fr) auto;
     width: auto;
     margin: 0;
     border: 1px solid rgba(47, 46, 58, 0.28);
+}
+
+.left-body-carousel .carousel-newspaper-lead .carousel-image-wrapper {
+    float: left;
+    width: 46%;
+    margin: 0 0.65rem 0.4rem 0;
 }
 
 .carousel-newspaper-lead .carousel-image-wrapper figcaption {
@@ -4143,6 +4362,12 @@ h2.titrelegal2 {
         #e2dac7;
 }
 
+.left-body-carousel .carousel-newspaper-placeholder {
+    float: left;
+    width: 46%;
+    margin: 0 0.65rem 0.4rem 0;
+}
+
 .carousel-newspaper-placeholder span {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 3rem;
@@ -4166,13 +4391,10 @@ h2.titrelegal2 {
 }
 
 .left-body-carousel .carousel-content {
-    display: flex;
-    flex-direction: column;
-    align-self: stretch;
-    height: 150px;
+    display: block;
+    height: auto;
     min-width: 0;
     padding: 0;
-    gap: 0.4rem;
 }
 
 .left-body-carousel .carousel-title-article {
@@ -4184,11 +4406,8 @@ h2.titrelegal2 {
 }
 
 .left-body-carousel .carousel-excerpt {
-    display: -webkit-box;
-    -webkit-line-clamp: 15;
-    line-clamp: 15;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    display: block;
+    overflow: visible;
     color: #35313a;
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 0.68rem;
@@ -4201,8 +4420,7 @@ h2.titrelegal2 {
 }
 
 .left-body-carousel .carousel-content .carousel-excerpt {
-    margin-top: auto;
-    margin-bottom: 0;
+    margin: 0;
 }
 
 .left-body-carousel .carousel-excerpt-continuation {
@@ -5781,16 +5999,11 @@ body.index-page .index-construction-main {
     margin-bottom: 2.5rem;
     margin-left: 0;
     margin-right: 0;
+    background: #2f2e3a;
 }
 
 .article-hero-bg {
-    position: absolute;
-    inset: -30px;
-    background-size: cover;
-    background-position: center;
-    filter: blur(18px);
-    transform: scale(1.12);
-    z-index: 0;
+    display: none;
 }
 
 .article-hero-image {

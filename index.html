@@ -59,9 +59,9 @@
             </button>
             <a href="html/accueil.html" class="index-login-button" data-i18n="login">Connexion</a>
             <nav class="index-secondary-nav" id="index-secondary-nav" aria-label="Navigation principale" hidden>
-                <button type="button" class="index-guide-tab" disabled>Le guide</button>
-                <button type="button" class="index-guide-tab" disabled>Les activités</button>
-                <button type="button" class="index-guide-tab" disabled>Des questions ?</button>
+                <button type="button" class="index-guide-tab" data-site-guide-trigger aria-controls="site-guide-modal">Le guide</button>
+                <button type="button" class="index-guide-tab" data-site-activities-trigger aria-controls="site-activities-modal">Les activités</button>
+                <button type="button" class="index-guide-tab" data-site-questions-trigger aria-controls="site-questions-modal">Des questions ?</button>
             </nav>
         </div>
     </header>
@@ -123,6 +123,39 @@
         </div>
     </main>
 
+    <dialog class="site-guide-modal" id="site-guide-modal" aria-labelledby="site-guide-title">
+        <div class="site-guide-modal__content">
+            <button class="site-guide-modal__close" type="button" aria-label="Fermer le guide">×</button>
+            <h2 id="site-guide-title"></h2>
+            <p class="site-guide-modal__intro" data-site-guide-intro>Chargement…</p>
+            <div class="site-guide-plan" data-site-guide-content aria-live="polite">
+                <p>Chargement du guide…</p>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="site-guide-modal site-activities-modal" id="site-activities-modal" aria-labelledby="site-activities-title">
+        <div class="site-guide-modal__content">
+            <button class="site-guide-modal__close" type="button" aria-label="Fermer les activités">×</button>
+            <h2 id="site-activities-title"></h2>
+            <p class="site-guide-modal__intro" data-site-activities-intro>Chargement…</p>
+            <div class="site-guide-plan site-activities-plan" data-site-activities-content aria-live="polite">
+                <p>Chargement des activités…</p>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="site-guide-modal site-questions-modal" id="site-questions-modal" aria-labelledby="site-questions-title">
+        <div class="site-guide-modal__content">
+            <button class="site-guide-modal__close" type="button" aria-label="Fermer les questions">×</button>
+            <h2 id="site-questions-title"></h2>
+            <p class="site-guide-modal__intro" data-site-questions-intro>Chargement…</p>
+            <div class="site-guide-plan site-activities-plan" data-site-questions-content aria-live="polite">
+                <p>Chargement des questions…</p>
+            </div>
+        </div>
+    </dialog>
+
     <footer class="footer footer-index" id="page-bottom">
         <div class="container">
             <nav class="footer-nav" aria-label="Liens de pied de page">
@@ -140,6 +173,7 @@
     <script src="java-script/interface/home-header-scroll.js"></script>
     <script src="java-script/interface/tagline-fireflies.js"></script>
     <script src="java-script/interface/index-language.js"></script>
+    <script src="java-script/interface/site-guide-markdown.js"></script>
     <script src="java-script/interface/index-header-nav.js"></script>
     <script src="java-script/recherche/recherche.js"></script>
     <script src="java-script/articles/carousel.js" defer></script>

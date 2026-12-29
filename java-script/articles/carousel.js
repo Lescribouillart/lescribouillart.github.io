@@ -23,30 +23,21 @@ function normalizeAssetPath(path) {
     return `${assetPrefix}${path.replace(/^\.\//, '')}`;
 }
 
-function splitCarouselExcerpt(excerpt) {
-    const sentences = (excerpt || '').match(/[^.!?]+[.!?]+(?:["»])?|[^.!?]+$/g) || [];
-    if (sentences.length < 2) {
-        return { introduction: excerpt || '', continuation: '' };
+function buildCarouselExcerpt(article) {
+    const fullExcerpt = article.excerpt || article.carouselExcerpt || '';
+    const compactExcerpt = article.carouselExcerpt || '';
+    const maxLength = 520;
+    const excerpt = compactExcerpt.length >= maxLength * 0.85
+        ? compactExcerpt
+        : fullExcerpt;
+
+    if (excerpt.length <= maxLength) {
+        return excerpt;
     }
 
-    const targetLength = Math.floor(excerpt.length * 0.6);
-    let characterCount = 0;
-    let splitIndex = 1;
-    let closestDistance = Infinity;
-
-    sentences.forEach((sentence, index) => {
-        characterCount += sentence.length;
-        const distance = Math.abs(characterCount - targetLength);
-        if (index < sentences.length - 1 && distance < closestDistance) {
-            closestDistance = distance;
-            splitIndex = index + 1;
-        }
-    });
-
-    return {
-        introduction: sentences.slice(0, splitIndex).join('').trim(),
-        continuation: sentences.slice(splitIndex).join('').trim()
-    };
+    const lastSpace = excerpt.lastIndexOf(' ', maxLength);
+    const end = lastSpace > maxLength * 0.7 ? lastSpace : maxLength;
+    return `${excerpt.slice(0, end).trim()}…`;
 }
 
 async function initCarousel() {
@@ -96,7 +87,7 @@ function renderCarousel() {
         const articleNumber = String(article.id).padStart(2, '0');
         const articleDate = article.carouselDate || article.date || 'Prochaine parution';
         const articleAuthor = article.author || 'La rédaction';
-        const articleExcerpt = splitCarouselExcerpt(article.carouselExcerpt || article.excerpt);
+        const articleExcerpt = buildCarouselExcerpt(article);
         articleCard.innerHTML = `
             <a href="${articleUrl}" class="carousel-card carousel-card-newspaper">
                 <div class="carousel-newspaper-masthead">
@@ -121,11 +112,8 @@ function renderCarousel() {
                     `}
                     <div class="carousel-content">
                         <h3 class="carousel-title-article">${article.title}</h3>
-                        <p class="carousel-excerpt">${articleExcerpt.introduction}</p>
+                        <p class="carousel-excerpt">${articleExcerpt}</p>
                     </div>
-                    ${articleExcerpt.continuation ? `
-                        <p class="carousel-excerpt carousel-excerpt-continuation">${articleExcerpt.continuation}</p>
-                    ` : ''}
                 </div>
                 <div class="carousel-newspaper-footer">
                     <span class="carousel-newspaper-author">Par ${articleAuthor}</span>
