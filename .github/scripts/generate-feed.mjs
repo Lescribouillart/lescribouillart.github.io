@@ -215,9 +215,14 @@ async function loadNewsItems() {
         const heading = section.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
         if (!id || !heading) continue;
 
-        const headingText = stripTags(heading).replace(/[.\s:]+$/, '');
-        const date = toDate(headingText, `la nouveauté #${id}`);
-        const title = headingText.replace(/^\d{1,2}\s+[A-Za-zÀ-ÿ]+\s+\d{4}\s*:\s*/u, '').trim();
+        const timeTag = section.match(/<time\b([^>]*)>([\s\S]*?)<\/time>/i);
+        const dateValue = timeTag ? getAttribute(`<time${timeTag[1]}>`, 'datetime') || stripTags(timeTag[2]) : '';
+        if (!dateValue) {
+            throw new Error(`Date introuvable pour la nouveauté #${id}.`);
+        }
+
+        const date = toDate(dateValue, `la nouveauté #${id}`);
+        const title = stripTags(heading).replace(/[.\s:]+$/, '').trim();
         const lists = [...section.matchAll(/<(?:ul|ol)\b[^>]*>[\s\S]*?<\/(?:ul|ol)>/gi)]
             .map((list) => list[0])
             .join('\n');
