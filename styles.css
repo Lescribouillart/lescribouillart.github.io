@@ -2229,12 +2229,8 @@ body.index-page .intro-site-bg {
     width: 68px;
     height: 68px;
     transform: translate(-50%, -50%);
-}
-
-.index-header-logo-link:focus-visible {
-    border-radius: 50%;
-    outline: 2px solid var(--secondary-color);
-    outline-offset: 3px;
+    cursor: default;
+    pointer-events: none;
 }
 
 .index-header-logo {
