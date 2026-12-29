@@ -133,6 +133,14 @@
             });
         });
 
+        const languageSummary = picker.querySelector('summary');
+        languageSummary?.addEventListener('click', function() {
+            const secondaryToggle = document.querySelector('.index-secondary-nav-toggle');
+            if (secondaryToggle?.getAttribute('aria-expanded') === 'true') {
+                secondaryToggle.click();
+            }
+        });
+
         document.addEventListener('click', function(event) {
             if (picker.open && !picker.contains(event.target)) {
                 picker.open = false;

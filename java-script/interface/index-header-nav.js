@@ -38,6 +38,11 @@
             return;
         }
 
+        const languagePicker = document.querySelector('.index-language-picker');
+        if (languagePicker) {
+            languagePicker.open = false;
+        }
+
         toggle.setAttribute('aria-expanded', 'true');
         toggle.setAttribute('aria-label', 'Masquer la navigation');
         navigation.hidden = false;
