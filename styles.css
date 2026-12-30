@@ -3733,10 +3733,35 @@ html.book-ready .book-main {
     z-index: 3;
     display: grid;
     justify-items: center;
+    gap: 0.65rem;
 }
 
 .saga-globe-stage:not(.is-awaiting-access) .saga-globe-access {
     display: none;
+}
+
+.saga-globe-direct-button {
+    min-height: 2.25rem;
+    padding: 0.55rem 1rem;
+    border: 1px solid rgba(232, 227, 213, 0.55);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--primary-color);
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.saga-globe-direct-button:hover,
+.saga-globe-direct-button:focus-visible {
+    color: #fff;
+    background: rgba(47, 46, 58, 0.78);
+}
+
+.saga-globe-direct-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
 }
 
 .saga-globe-canvas {
@@ -3798,28 +3823,12 @@ html.book-ready .book-main {
     max-height: 86%;
 }
 
-.saga-globe-stage:not(:fullscreen) .saga-globe-viewer-panel.is-ecluselac-view .saga-globe-viewer-stage {
-    width: min(70vw, 420px);
-    height: min(680px, calc(100vh - 190px));
-    max-height: calc(100vh - 190px);
+.saga-globe-viewer-panel.is-france-view .saga-globe-viewer-stage,
+.saga-globe-viewer-panel.is-ecluselac-view .saga-globe-viewer-stage {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-}
-
-.saga-globe-stage:not(:fullscreen) .saga-globe-viewer-panel.is-ecluselac-view .saga-globe-viewer-image-wrap {
-    width: 100%;
-    height: calc(100% - 84px);
-    max-height: none;
-}
-
-.saga-globe-stage:not(:fullscreen) .saga-globe-viewer-panel.is-ecluselac-view .saga-globe-viewer-image {
-    width: 100%;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
 }
 
 .saga-globe-viewer-close {

@@ -288,6 +288,7 @@
 		const loaderNode = root.querySelector('[data-saga-globe-loader]');
 		const accessNode = root.querySelector('[data-saga-globe-access]');
 		const accessButtonNode = root.querySelector('[data-saga-globe-access-button]');
+		const directButtonNode = root.querySelector('[data-saga-globe-direct-button]');
 		const fullscreenButtonNode = root.querySelector('[data-saga-globe-fullscreen]');
 		const loaderBarNode = root.querySelector('[data-saga-globe-loader-bar]');
 		const statusNode = root.querySelector('[data-saga-globe-status]');
@@ -645,13 +646,54 @@
 			}
 		}
 
+		function fitViewerToImage() {
+			if (!viewerPanelNode || !viewerImageNode || !viewerImageNode.naturalWidth || !viewerImageNode.naturalHeight) {
+				return;
+			}
+
+			const imageWrapNode = viewerPanelNode.querySelector('.saga-globe-viewer-image-wrap');
+			const stageNode = viewerPanelNode.querySelector('.saga-globe-viewer-stage');
+			if (!imageWrapNode || !stageNode) {
+				return;
+			}
+
+			const panelRect = viewerPanelNode.getBoundingClientRect();
+			const thumbnailsHeight = 84;
+			const horizontalMargin = document.fullscreenElement === viewerPanelNode ? 0 : 32;
+			const verticalMargin = document.fullscreenElement === viewerPanelNode ? 120 : 84;
+			const availableWidth = Math.max(180, panelRect.width - horizontalMargin);
+			const availableHeight = Math.max(180, panelRect.height - verticalMargin);
+			const imageRatio = viewerImageNode.naturalWidth / viewerImageNode.naturalHeight;
+
+			let fitWidth = availableWidth;
+			let fitHeight = fitWidth / imageRatio;
+
+			if (fitHeight > availableHeight) {
+				fitHeight = availableHeight;
+				fitWidth = fitHeight * imageRatio;
+			}
+
+			const stageHeight = document.fullscreenElement === viewerPanelNode
+				? availableHeight + 84
+				: fitHeight + thumbnailsHeight;
+
+			stageNode.style.width = `${Math.round(fitWidth)}px`;
+			stageNode.style.height = `${Math.round(stageHeight)}px`;
+			imageWrapNode.style.width = `${Math.round(fitWidth)}px`;
+			imageWrapNode.style.height = `${Math.round(fitHeight)}px`;
+			viewerImageNode.style.width = `${Math.round(fitWidth)}px`;
+			viewerImageNode.style.height = `${Math.round(fitHeight)}px`;
+		}
+
 		async function openViewerPanel(config) {
 			if (!viewerPanelNode) {
 				return;
 			}
 
 			const isEcluselacView = Boolean(config?.imageSrc?.includes('ecluselac'));
+			const isFranceView = Boolean(config?.imageSrc?.includes('francefull'));
 			viewerPanelNode.classList.toggle('is-ecluselac-view', isEcluselacView);
+			viewerPanelNode.classList.toggle('is-france-view', isFranceView);
 			root.classList.toggle('is-ecluselac-view', isEcluselacView);
 
 			// marquer la vue courante (utile pour décider du comportement du bouton retour)
@@ -750,6 +792,12 @@
 					viewerImageNode.hidden = false;
 					resetViewerPanZoom();
 					positionSanTorgaElements();
+					fitViewerToImage();
+					if (!viewerPanelNode._sagaFitHandler) {
+						viewerPanelNode._sagaFitHandler = () => fitViewerToImage();
+						window.addEventListener('resize', viewerPanelNode._sagaFitHandler);
+						document.addEventListener('fullscreenchange', viewerPanelNode._sagaFitHandler);
+					}
 
 					// Afficher le bouton retour uniquement pour le plan d'Ecluselac
 					try {
@@ -1479,6 +1527,17 @@
 			accessButtonNode.focus();
 		} else {
 			revealMap();
+		}
+
+		if (directButtonNode) {
+			directButtonNode.addEventListener('click', function() {
+				const thumbFrance = root.querySelector('[data-saga-thumb="france"]')
+					|| document.querySelector('[data-saga-thumb="france"]');
+
+				if (thumbFrance) {
+					thumbFrance.click();
+				}
+			});
 		}
 
 		// --- Miniatures de navigation (France / Écluselac / Globe)
