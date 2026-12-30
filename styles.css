@@ -3690,10 +3690,33 @@ html.book-ready .book-main {
 }
 
 .saga-globe-stage.is-loading .saga-globe-canvas,
-.saga-globe-stage.is-loading .saga-globe-overlay,
+.saga-globe-stage.is-loading .saga-globe-overlay {
+    opacity: 0;
+}
+
 .saga-globe-stage.is-awaiting-access .saga-globe-canvas,
 .saga-globe-stage.is-awaiting-access .saga-globe-overlay {
     opacity: 0;
+}
+
+.saga-globe-stage.is-awaiting-access::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    width: min(440px, 82%);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background:
+        linear-gradient(rgba(7, 12, 20, 0.18), rgba(7, 12, 20, 0.18)),
+        url("./images/cartes/planete.webp") center / cover no-repeat;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.42);
+    filter: blur(7px) brightness(0.78);
+    transform: scale(1.035);
+    pointer-events: none;
+}
+
+.saga-globe-stage.is-awaiting-access .saga-globe-access {
+    z-index: 3;
 }
 
 .saga-globe-stage:not(.is-loading) .saga-globe-loader {
@@ -3714,7 +3737,8 @@ html.book-ready .book-main {
 .saga-globe-canvas {
     position: absolute;
     inset: 0;
-    transition: opacity 220ms ease;
+    z-index: 1;
+    transition: opacity 220ms ease, filter 220ms ease, transform 220ms ease;
 }
 
 .saga-globe-canvas canvas {
