@@ -445,6 +445,8 @@
 			}
 
 			viewerPanelNode.hidden = true;
+			viewerPanelNode.classList.remove('is-ecluselac-view');
+			root.classList.remove('is-ecluselac-view');
 
 			if (viewerLoadingNode) {
 				viewerLoadingNode.hidden = true;
@@ -458,6 +460,7 @@
 
 			if (viewerImageNode) {
 				viewerImageNode.hidden = true;
+				resetViewerPanZoom();
 			}
 
 			if (viewerDotNode) {
@@ -529,10 +532,127 @@
 			}
 		}
 
+		function resetViewerPanZoom() {
+			if (!viewerImageNode) {
+				return;
+			}
+
+			const wrap = viewerImageNode.parentElement;
+			viewerImageNode.style.width = '';
+			viewerImageNode.style.maxHeight = '';
+			viewerImageNode.style.objectFit = '';
+			viewerImageNode.style.transform = '';
+			if (wrap) {
+				wrap.classList.remove('is-dragging');
+				wrap.scrollLeft = 0;
+				wrap.scrollTop = 0;
+				wrap._sagaViewerZoom = 1;
+				wrap._sagaViewerPanX = 0;
+				wrap._sagaViewerPanY = 0;
+			}
+		}
+
+		function initViewerPanZoom() {
+			if (!viewerImageNode) {
+				return;
+			}
+
+			const wrap = viewerImageNode.parentElement;
+			if (!wrap) {
+				return;
+			}
+
+			resetViewerPanZoom();
+			wrap._sagaViewerZoom = 1;
+
+			const setZoom = (zoom) => {
+				const nextZoom = Math.max(1, Math.min(3, zoom));
+				wrap._sagaViewerZoom = nextZoom;
+
+				if (nextZoom === 1) {
+					viewerImageNode.style.width = '';
+					viewerImageNode.style.maxHeight = '';
+					viewerImageNode.style.objectFit = '';
+					viewerImageNode.style.transform = '';
+					wrap.scrollLeft = 0;
+					wrap.scrollTop = 0;
+					wrap.style.justifyContent = '';
+					wrap.style.alignItems = '';
+				} else {
+					viewerImageNode.style.width = `${nextZoom * 100}%`;
+					viewerImageNode.style.maxHeight = 'none';
+					viewerImageNode.style.objectFit = 'contain';
+					viewerImageNode.style.transform = '';
+					wrap.style.justifyContent = 'flex-start';
+					wrap.style.alignItems = 'flex-start';
+				}
+
+				positionSanTorgaElements();
+				if (viewerDotNode && typeof viewerDotNode._positionHandler === 'function') {
+					viewerDotNode._positionHandler();
+				}
+			};
+
+			if (!wrap._sagaViewerPanZoomAttached) {
+				wrap.addEventListener('wheel', (event) => {
+					event.preventDefault();
+					const direction = event.deltaY > 0 ? -0.15 : 0.15;
+					setZoom((wrap._sagaViewerZoom || 1) + direction);
+				}, { passive: false });
+
+				viewerImageNode.addEventListener('pointerdown', (event) => {
+					if ((wrap._sagaViewerZoom || 1) <= 1) {
+						return;
+					}
+					event.preventDefault();
+					wrap._sagaViewerDragging = true;
+					wrap._sagaViewerPointerId = event.pointerId;
+					wrap._sagaViewerStartX = event.clientX;
+					wrap._sagaViewerStartY = event.clientY;
+					wrap._sagaViewerStartScrollLeft = wrap.scrollLeft;
+					wrap._sagaViewerStartScrollTop = wrap.scrollTop;
+					wrap.classList.add('is-dragging');
+					viewerImageNode.setPointerCapture(event.pointerId);
+				});
+
+				viewerImageNode.addEventListener('pointermove', (event) => {
+					if (!wrap._sagaViewerDragging || wrap._sagaViewerPointerId !== event.pointerId) {
+						return;
+					}
+					event.preventDefault();
+					wrap.scrollLeft = wrap._sagaViewerStartScrollLeft - (event.clientX - wrap._sagaViewerStartX);
+					wrap.scrollTop = wrap._sagaViewerStartScrollTop - (event.clientY - wrap._sagaViewerStartY);
+					positionSanTorgaElements();
+					if (viewerDotNode && typeof viewerDotNode._positionHandler === 'function') {
+						viewerDotNode._positionHandler();
+					}
+				});
+
+				const stopDragging = (event) => {
+					if (!wrap._sagaViewerDragging || wrap._sagaViewerPointerId !== event.pointerId) {
+						return;
+					}
+					wrap._sagaViewerDragging = false;
+					wrap.classList.remove('is-dragging');
+					if (viewerImageNode.hasPointerCapture(event.pointerId)) {
+						viewerImageNode.releasePointerCapture(event.pointerId);
+					}
+				};
+
+				viewerImageNode.addEventListener('pointerup', stopDragging);
+				viewerImageNode.addEventListener('pointercancel', stopDragging);
+				wrap._sagaViewerPanZoomAttached = true;
+			}
+		}
+
 		async function openViewerPanel(config) {
 			if (!viewerPanelNode) {
 				return;
 			}
+
+			const isEcluselacView = Boolean(config?.imageSrc?.includes('ecluselac'));
+			viewerPanelNode.classList.toggle('is-ecluselac-view', isEcluselacView);
+			root.classList.toggle('is-ecluselac-view', isEcluselacView);
 
 			// marquer la vue courante (utile pour décider du comportement du bouton retour)
 			if (viewerPanelNode) viewerPanelNode._currentView = config;
@@ -628,6 +748,7 @@
 
 				if (loaded) {
 					viewerImageNode.hidden = false;
+					resetViewerPanZoom();
 					positionSanTorgaElements();
 
 					// Afficher le bouton retour uniquement pour le plan d'Ecluselac
