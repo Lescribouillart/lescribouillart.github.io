@@ -302,6 +302,8 @@
 		const viewerLoadingNode = root.querySelector('[data-saga-viewer-loading]') || document.querySelector('[data-saga-viewer-loading]');
 		const viewerLoadingBarNode = root.querySelector('[data-saga-viewer-loading-bar]') || document.querySelector('[data-saga-viewer-loading-bar]');
 		const viewerFullscreenButtonNode = root.querySelector('[data-saga-viewer-fullscreen]') || document.querySelector('[data-saga-viewer-fullscreen]');
+		const resetButtonNode = root.querySelector('[data-saga-globe-reset]')
+			|| document.querySelector('[data-saga-globe-reset]');
 		const viewerCloseNodes = root.querySelectorAll('[data-saga-viewer-close]').length
 			? root.querySelectorAll('[data-saga-viewer-close]')
 			: document.querySelectorAll('[data-saga-viewer-close]');
@@ -448,6 +450,9 @@
 			viewerPanelNode.hidden = true;
 			viewerPanelNode.classList.remove('is-ecluselac-view');
 			root.classList.remove('is-ecluselac-view');
+			if (resetButtonNode) {
+				resetButtonNode.hidden = true;
+			}
 
 			if (viewerLoadingNode) {
 				viewerLoadingNode.hidden = true;
@@ -486,6 +491,50 @@
 			// reset position overrides when fully closing
 			resetCloseButtonPosition();
 			revealMap();
+		}
+
+		function resetToGlobeStart() {
+			viewerLoadRequestId += 1;
+
+			if (document.fullscreenElement) {
+				document.exitFullscreen().catch(() => {});
+			}
+
+			if (viewerPanelNode) {
+				viewerPanelNode.hidden = true;
+				viewerPanelNode.classList.remove('is-ecluselac-view', 'is-france-view');
+				viewerPanelNode._currentView = null;
+			}
+
+			root.classList.remove('is-ecluselac-view');
+			window.cancelAnimationFrame(animationFrameId);
+			animationFrameId = 0;
+			setAccessState(true);
+			setLoaderVisible(false);
+			setFullscreenButtonVisible(false);
+
+			if (viewerLoadingNode) {
+				viewerLoadingNode.hidden = true;
+			}
+			if (viewerImageNode) {
+				viewerImageNode.hidden = true;
+				resetViewerPanZoom();
+			}
+			if (viewerDotNode) {
+				viewerDotNode.style.display = 'none';
+			}
+			if (sanTorgaHotspotNode) {
+				sanTorgaHotspotNode.hidden = true;
+			}
+			if (directButtonNode) {
+				directButtonNode.hidden = false;
+			}
+			if (resetButtonNode) {
+				resetButtonNode.hidden = true;
+			}
+			if (typeof setActiveThumb === 'function') {
+				setActiveThumb('globe');
+			}
 		}
 
 		// Positionnement dynamique du bouton retour par rapport à la section principale
@@ -689,6 +738,10 @@
 		async function openViewerPanel(config) {
 			if (!viewerPanelNode) {
 				return;
+			}
+
+			if (resetButtonNode) {
+				resetButtonNode.hidden = false;
 			}
 
 			window.cancelAnimationFrame(animationFrameId);
@@ -1512,6 +1565,9 @@
 			setLoaderVisible(false);
 			setFullscreenButtonVisible(Boolean(document.fullscreenEnabled && fullscreenButtonNode));
 			updateFullscreenButtonLabel();
+			if (resetButtonNode) {
+				resetButtonNode.hidden = false;
+			}
 			window.cancelAnimationFrame(animationFrameId);
 			animationFrameId = 0;
 			animate();
@@ -1556,6 +1612,10 @@
 					thumbFrance.click();
 				}
 			});
+		}
+
+		if (resetButtonNode) {
+			resetButtonNode.addEventListener('click', resetToGlobeStart);
 		}
 
 		// --- Miniatures de navigation (France / Écluselac / Globe)

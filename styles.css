@@ -3447,16 +3447,61 @@ html.book-ready .book-main {
     gap: 2rem;
     align-items: center;
     margin-top: 1rem;
-    overflow: hidden;
+    overflow: visible;
 }
 
 .saga-globe-panel-centered {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
+    position: relative;
 }
 
 .saga-globe-panel-centered .saga-globe-stage {
     width: min(100%, 580px);
+}
+
+.saga-globe-planisphere-icon {
+    position: absolute;
+    top: 1rem;
+    left: calc(50% - 358px);
+    z-index: 20;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    box-sizing: border-box;
+    border: 1px solid rgba(232, 227, 213, 0.24);
+    border-radius: 16px;
+    background: #2f2e3a;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.24);
+    cursor: pointer;
+}
+
+.saga-globe-planisphere-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+.saga-globe-planisphere-icon:hover,
+.saga-globe-planisphere-icon:focus-visible {
+    border-color: rgba(123, 163, 216, 0.65);
+}
+
+.saga-globe-planisphere-icon:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+.saga-globe-planisphere-icon[hidden] {
+    display: none;
+}
+@media (max-width: 900px) {
+    .saga-globe-planisphere-icon {
+        left: calc(50% - min(290px, 50vw) - 68px);
+    }
 }
 
 .saga-globe-copy {
@@ -3499,7 +3544,7 @@ html.book-ready .book-main {
         radial-gradient(circle at bottom, rgba(13, 22, 36, 0.58), transparent 48%),
         linear-gradient(180deg, rgba(9, 16, 28, 0.88), rgba(5, 10, 18, 0.98));
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 18px 40px rgba(0, 0, 0, 0.28);
-    overflow: hidden;
+    overflow: visible;
 }
 
 .saga-globe-stage.is-ecluselac-view {
