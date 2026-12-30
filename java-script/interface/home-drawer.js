@@ -1,5 +1,6 @@
 (function() {
     'use strict';
+    const drawerScriptUrl = document.currentScript?.src;
 
     document.addEventListener('DOMContentLoaded', function() {
         const toggleButtons = document.querySelectorAll('button.header-drawer-toggle');
@@ -10,6 +11,37 @@
 
         if (!toggleButtons.length || !sidePanel || !backdrop) {
             return;
+        }
+
+        const panelLinks = sidePanel.querySelectorAll('a.home-side-panel-text');
+
+        panelLinks.forEach(function(link) {
+            if (link.querySelector('.home-side-panel-nav-marker')) {
+                return;
+            }
+
+            const leftMarker = document.createElement('img');
+            leftMarker.className = 'home-side-panel-nav-marker home-side-panel-nav-marker-left';
+            leftMarker.src = drawerScriptUrl
+                ? new URL('../../images/icons/navigation/racinegauche.webp', drawerScriptUrl).href
+                : 'images/icons/navigation/racinegauche.webp';
+            leftMarker.alt = '';
+            leftMarker.setAttribute('aria-hidden', 'true');
+
+            const rightMarker = document.createElement('img');
+            rightMarker.className = 'home-side-panel-nav-marker home-side-panel-nav-marker-right';
+            rightMarker.src = drawerScriptUrl
+                ? new URL('../../images/icons/navigation/racinedroite.webp', drawerScriptUrl).href
+                : 'images/icons/navigation/racinedroite.webp';
+            rightMarker.alt = '';
+            rightMarker.setAttribute('aria-hidden', 'true');
+
+            link.append(leftMarker, rightMarker);
+        });
+
+        const chronologyLink = sidePanel.querySelector('a.home-side-panel-text[href$="feuillet.html"], a.home-side-panel-text[href$="/feuillet.html"]');
+        if (chronologyLink) {
+            chronologyLink.classList.add('selected-bg');
         }
 
         function setDrawerState(isOpen) {
