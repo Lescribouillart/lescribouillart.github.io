@@ -793,8 +793,11 @@ body.home-drawer-open .intro-site-content .intro-search-container {
 
 .home-side-panel-text {
     display: inline-block;
+    width: 160px;
+    box-sizing: border-box;
     padding: 0.1rem 0.3rem;
     border-radius: 8px;
+    text-align: center;
 }
 
 .home-side-panel-nav-marker {
@@ -810,11 +813,11 @@ body.home-drawer-open .intro-site-content .intro-search-container {
 }
 
 .home-side-panel-nav-marker-left {
-    left: -34px;
+    left: -40px;
 }
 
 .home-side-panel-nav-marker-right {
-    right: -34px;
+    right: -40px;
 }
 
 .home-side-panel-text.selected-bg .home-side-panel-nav-marker {
