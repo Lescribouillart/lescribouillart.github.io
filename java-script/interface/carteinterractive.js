@@ -485,6 +485,7 @@
 
 			// reset position overrides when fully closing
 			resetCloseButtonPosition();
+			revealMap();
 		}
 
 		// Positionnement dynamique du bouton retour par rapport à la section principale
@@ -690,6 +691,9 @@
 				return;
 			}
 
+			window.cancelAnimationFrame(animationFrameId);
+			animationFrameId = 0;
+
 			const isEcluselacView = Boolean(config?.imageSrc?.includes('ecluselac'));
 			const isFranceView = Boolean(config?.imageSrc?.includes('francefull'));
 			viewerPanelNode.classList.toggle('is-ecluselac-view', isEcluselacView);
@@ -767,7 +771,14 @@
 			if (viewerImageNode) {
 				viewerImageNode.alt = config.alt;
 				const imageLoadPromise = new Promise((resolve) => {
-					viewerImageNode.onload = () => resolve(true);
+					viewerImageNode.onload = async () => {
+						if (typeof viewerImageNode.decode === 'function') {
+							try {
+								await viewerImageNode.decode();
+							} catch (error) {}
+						}
+						resolve(true);
+					};
 					viewerImageNode.onerror = () => resolve(false);
 					viewerImageNode.src = config.imageSrc;
 				});
@@ -778,7 +789,9 @@
 					return;
 				}
 
-				await animateViewerLoadingProgress(65, 100, 280);
+				if (viewerLoadingNode && !viewerLoadingNode.hidden) {
+					await animateViewerLoadingProgress(65, 100, 280);
+				}
 
 				if (requestId !== viewerLoadRequestId) {
 					return;
@@ -1499,6 +1512,8 @@
 			setLoaderVisible(false);
 			setFullscreenButtonVisible(Boolean(document.fullscreenEnabled && fullscreenButtonNode));
 			updateFullscreenButtonLabel();
+			window.cancelAnimationFrame(animationFrameId);
+			animationFrameId = 0;
 			animate();
 		};
 
@@ -1531,6 +1546,9 @@
 
 		if (directButtonNode) {
 			directButtonNode.addEventListener('click', function() {
+				setAccessState(false);
+				directButtonNode.hidden = true;
+
 				const thumbFrance = root.querySelector('[data-saga-thumb="france"]')
 					|| document.querySelector('[data-saga-thumb="france"]');
 
